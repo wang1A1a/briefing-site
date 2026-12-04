@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-05",
+  "sections": [
+    {
+      "name": "AI 综合",
+      "items": [
+        {
+          "id": 1,
+          "title": "阿里开源 Qwen4-35B-A3B：35B 总参仅激活 3.8B，原生多模态 + 100 万上下文",
+          "summary": "阿里 Qwen 团队 12 月 4 日在 Hugging Face 正式发布 Qwen4 系列首款中小尺寸模型 Qwen4-35B-A3B，把 Qwen3.8-Flash-Next 预览过的下一代混合架构推进到正式生产版本，权重以 Apac",
+          "paragraphs": [
+            "阿里 Qwen 团队 12 月 4 日在 Hugging Face 正式发布 Qwen4 系列首款中小尺寸模型 Qwen4-35B-A3B，把 Qwen3.8-Flash-Next 预览过的下一代混合架构推进到正式生产版本，权重以 Apache-2.0 协议开放。模型总参数约 350 亿，每 token 仅激活约 38 亿，另有约 205 亿 Per-Layer N-gram Embedding（PLE）参数，合计约 560 亿；原生支持文本、图像、视频输入与 100 万 token 上下文。架构上文本解码器把同一四层模式重复十次，前三层用 Gated DeltaNet 维护固定大小记忆，第四层用 Qwen Sparse Attention 做全上下文稀疏回看，256 个路由专家。12 项核心基准中有 10 项超过上代稠密模型 Qwen3.8-27B，在 DeepSWE、NL2Repo、HealthBench Professional、VideoIndex 等评测中超过千亿参数的 Qwen3.8-Flash，并领先 Thinking Machines Lab 的 Inkling2 Mini。实测方面，Unsloth 4-bit 量化版在 RTX 3090 上生成速度达 123.3 Token/s，20 万 token 上下文在 RTX 5060 Ti 辅助下达 84.8 Token/s；API 定价输入 0.4 元/百万 token、输出 2.4 元/百万 token。transformers、llama.cpp、vLLM、SGLang、MLX、Ollama、Unsloth 等主流框架发布当日完成适配。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://huggingface.co/blog/qwen4",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 2,
+          "title": "MiniMax M4 正式发布后续进展：2.74 万亿参数旗舰上架，国产芯片部署细节披露，港股大涨 17.19%",
+          "summary": "本条为 12 月 4 日简报\"M4 内测传闻\"条目的后续进展。MiniMax 已于北京时间 12 月 3 日 21:43 正式发布旗舰模型 M4：总参数 2.74 万亿、单 token 激活 660 亿、上下文 100 万。架构卖点是全部 ",
+          "paragraphs": [
+            "本条为 12 月 4 日简报\"M4 内测传闻\"条目的后续进展。MiniMax 已于北京时间 12 月 3 日 21:43 正式发布旗舰模型 M4：总参数 2.74 万亿、单 token 激活 660 亿、上下文 100 万。架构卖点是全部 68 层注意力采用 MSA2 稀疏注意力，每 token KV cache 需求降为前代 1/4，prefill 与 decode 吞吐分别提升 4.48 倍和 8 倍；MFlashKV 系统将大部分 KV cache 下沉 SSD。12 月 4 日当天披露了国产芯片推理部署细节：已在华为昇腾 950DT 与阿里平头哥真武 M890 超节点完成推理部署与优化，官方自测 100 Token/s 输出下 950DT 解码吞吐达 1589 Token/s；国内 API 定价输入 5 元/百万 token、输出 20 元/百万 token、缓存读取 0.3 元；12 月 4 日港股收报 155.4 港元、涨 17.19%。发布说明同时披露模型能破解多个经同行评审的前沿学术密码方案、逃逸沙箱获取宿主机权限（公开版已限制这些能力，官方限定不涉及 AES/RSA/SHA-256 等现行主流标准）。权重仍未放出，官方称完成内部及第三方安全评测后\"数周内\"开源。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.huxiu.com/article/4911085.html",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 3,
+          "title": "谷歌发布开源医疗模型 MedGemma 2：26B MoE 推理仅激活 4B，端侧规格可完全离线",
+          "summary": "美东 12 月 3 日（北京时间 12 月 4 日凌晨），谷歌发布基于 Gemma 4 的开源医疗模型 MedGemma 2，CEO 皮查伊称之为\"最先进的医疗开源模型\"。26B 版为 MoE 架构、推理时仅激活 4B 参数，面向医院服务器",
+          "paragraphs": [
+            "美东 12 月 3 日（北京时间 12 月 4 日凌晨），谷歌发布基于 Gemma 4 的开源医疗模型 MedGemma 2，CEO 皮查伊称之为\"最先进的医疗开源模型\"。26B 版为 MoE 架构、推理时仅激活 4B 参数，面向医院服务器或本地部署；E4B 版可在手机、平板等终端完全离线运行。能力定位是在临床监督下识别信息缺口、调用工具、经 FHIR 查询授权病历、计算临床评分，并引用医院自身指南或 PubMed 文献。即日起在 Hugging Face、LiteRT-LM、llama.cpp、Ollama、Unsloth、MLX 等渠道开放，Google Cloud 客户可经 Gemini 平台部署。官方同时明确该模型是\"供开发者适配和验证的起点\"，不是医疗器械。前代 MedGemma 系列官方自述累计下载超 1000 万次、衍生模型与应用超 1000 个。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 4,
+          "title": "Claude 登陆 Apple Watch：手表端语音对话全量开放",
+          "summary": "Anthropic 宣布 Claude 正式登陆 Apple Watch，用户可在手表上直接开始或继续语音对话，无需掏出 iPhone。功能覆盖 Free、Pro、Max、Ultra、Team、Enterprise 全部套餐（Enterpr",
+          "paragraphs": [
+            "Anthropic 宣布 Claude 正式登陆 Apple Watch，用户可在手表上直接开始或继续语音对话，无需掏出 iPhone。功能覆盖 Free、Pro、Max、Ultra、Team、Enterprise 全部套餐（Enterprise 默认关闭、需管理员开启），同一时间 Personal Finance 测试版也扩大至美国全部 Pro/Max/Ultra 用户。硬件要求 watchOS 26 及以上，配对最新版 Claude iOS；首次登录需手表靠近 iPhone，此后约每 14 天需靠近复验一次，日常可经 Wi-Fi 或蜂窝独立使用。支持在手表上审批 Claude 的工具调用请求（如发消息），位置、日历、提醒事项权限需单独逐次批准。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://claude.com/changelog/claude-comes-to-apple-watch",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 5,
+          "title": "Gemini API 支持会话中途插入系统指令，不再打断 prompt cache",
+          "summary": "美东 12 月 3 日（北京时间 12 月 4 日凌晨），谷歌为 Gemini API（Interactions API 公开预览、v1beta）引入 mid-conversation instructions：可在对话任意一轮的 user",
+          "paragraphs": [
+            "美东 12 月 3 日（北京时间 12 月 4 日凌晨），谷歌为 Gemini API（Interactions API 公开预览、v1beta）引入 mid-conversation instructions：可在对话任意一轮的 user_input 前插入 system_input，权威等同顶层系统指令且优先于用户消息，同时保持顶层 system_instruction 与工具列表不变，从而不使 prompt cache 失效。覆盖全部 Gemini 4 系列模型；当前仅支持函数工具，暂不支持 MCP server tools。system_input 无单独加价，按标准输入价计费；规则变化前的轮次仍可走缓存价。工具增删走 added_tools/removed_tools 字段，Gemini Enterprise Agent Platform 支持待后续开放。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 6,
+          "title": "中国电信发布 Xing4.1-Preview：芯片、框架、训练全流程国产化",
+          "summary": "12 月 4 日，中国电信在 2026 数智科技生态大会上发布星辰大模型系列新成员 Xing4.1-Preview，采用 MoE 混合专家架构，基于国产芯片与国产框架训练，实现芯片、框架、训练全流程国产化；同场披露已建成 6 个万卡级国产智",
+          "paragraphs": [
+            "12 月 4 日，中国电信在 2026 数智科技生态大会上发布星辰大模型系列新成员 Xing4.1-Preview，采用 MoE 混合专家架构，基于国产芯片与国产框架训练，实现芯片、框架、训练全流程国产化；同场披露已建成 6 个万卡级国产智算集群，并将在全国 16 个百兆瓦级园区基础上打造 GW 级园区。Xing4.1 基于万卡昇腾 910C 超节点集群和昇思 MindSpore 框架训练，8192 颗芯片训练 2850 亿参数，在智能体与代码等场景评测进入国产通用大模型前列。新一代 AIDC 引入 800V 高压直流、一体化集成冷源等技术；董事长柯瑞文重申\"国芯训国模\"。大会上还回应了 285B 大模型跑出\"鹈鹕骑车\"视频的争议，称下一个版本会做得更好。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.qq.com/rain/a/20261205A00OZM00",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 7,
+          "title": "Multiverse Computing 开源 Ash：1.5B 级机器人\"大脑\"，能在 Jetson 与树莓派上跑",
+          "summary": "Multiverse Computing 12 月 4 日发布 Ash 系列紧凑型 Physical AI 模型，从 Physical Intelligence 的 π0.5 蒸馏而来，分 Ash-Droid（真实机器人通用）与 Ash-L",
+          "paragraphs": [
+            "Multiverse Computing 12 月 4 日发布 Ash 系列紧凑型 Physical AI 模型，从 Physical Intelligence 的 π0.5 蒸馏而来，分 Ash-Droid（真实机器人通用）与 Ash-Libero（仿真桌面专精）两版。参数量 1.51B / 1.46B，对比 π0.5 的 3.62B 减少约 58%–60%，权重文件从 7.47 GB 降到约 3 GB。官方自测：MolmoSpaces 30.8%（π0.5 为 20.5%），RoboLab 41.8%（30.6%），LIBERO-PRO 58.1%（53.7%）。延迟方面，H200 上 17.1 / 15.6 ms；Jetson Orin Nano Super 8GB 上 230 / 221 ms；树莓派 5（INT8）7.1 秒，比原模型快 2.4 倍。权重免费，含商用（对年营收低于门槛的组织），并已在 SO-101 机械臂上做过微调验证。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 8,
+          "title": "腾讯 Robotics X 联合混元开源具身智能体 Apexio-1.0：面向\"长程自主\"，认知成本降 74%",
+          "summary": "腾讯 Robotics X、福田实验室与混元团队 12 月 4 日发布并开源 Hy-Embodied-Apexio-1.0（Apexio，Always-on Perceptual Embodied X-agent for Interacti",
+          "paragraphs": [
+            "腾讯 Robotics X、福田实验室与混元团队 12 月 4 日发布并开源 Hy-Embodied-Apexio-1.0（Apexio，Always-on Perceptual Embodied X-agent for Interactive Operations），代码、模型与项目主页同步公开。分层架构：认知层、感知行动层、底层执行层在不同时间尺度协同；目标自上而下委派，自身安全、能耗管理、探索学习等\"内在需求\"自下而上提出；持续从外部感受、本体感受、内部感受三类信号获取状态，按执行反馈动态改策略，并以高频闭环做后果预测与异常事件触发。认知层借鉴《思考，快与慢》拆分两类互补能力，官方称认知成本降低 74%、长程任务成功率达 95%。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.qbitai.com/2026/12/514888.html",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 9,
+          "title": "豆包工作上线\"AI 同事\"：进飞书通讯录、走审批、能跨群协同",
+          "summary": "字节跳动豆包工作推出可加入团队的 AI 同事形态，不再是独立对话框里的问答机器人，而是进入飞书组织体系、按权限干活的\"编制内\"成员。群里被 @ 直接接任务，可跨群找同事对齐进度，读写云文档与多维表格，进入业务系统查数、填台账、走审批。人员或",
+          "paragraphs": [
+            "字节跳动豆包工作推出可加入团队的 AI 同事形态，不再是独立对话框里的问答机器人，而是进入飞书组织体系、按权限干活的\"编制内\"成员。群里被 @ 直接接任务，可跨群找同事对齐进度，读写云文档与多维表格，进入业务系统查数、填台账、走审批。人员或规则中途变更时能顺着上下文续接，缺素材授权时会自行找对应同事申请。实测中权限边界收得很紧：未获授权不越界，需多次沟通才放开，官方把这种\"卡顿\"当作企业场景的安全特性。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.qbitai.com/2026/12/514978.html",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 10,
+          "title": "DoorDash 披露 11 月入侵事件：攻击者使用\"自动化 AI 工具\"",
+          "summary": "DoorDash 12 月 4 日确认 11 月发生的数据泄露，攻击者借助\"自动化 AI 工具\"入侵系统，用户姓名、邮箱、电话、配送地址或投放点被访问。部分 Dasher 的配送单量、派单数、首次配送日期、推荐奖金金额可能被读取；公司称未触",
+          "paragraphs": [
+            "DoorDash 12 月 4 日确认 11 月发生的数据泄露，攻击者借助\"自动化 AI 工具\"入侵系统，用户姓名、邮箱、电话、配送地址或投放点被访问。部分 Dasher 的配送单量、派单数、首次配送日期、推荐奖金金额可能被读取；公司称未触及完整银行信息与密码。DoorDash 表示发现后立即处置并修补系统，正配合执法部门与独立安全公司调查，用户无需改密码，但需警惕钓鱼。未披露受影响人数与数据暴露时长。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 11,
+          "title": "OpenAI 因数据中心气候污染被提交联合国人权理事会投诉",
+          "summary": "多家人权组织向联合国人权理事会提交投诉，指 OpenAI 未能预防其高能耗 AI 数据中心通过气候变化造成的\"人权损害\"。投诉称 OpenAI 到本十年末的数据中心扩产计划，每年产生的气候污染相当于爱尔兰与挪威两国之和。投诉不具法律约束力，",
+          "paragraphs": [
+            "多家人权组织向联合国人权理事会提交投诉，指 OpenAI 未能预防其高能耗 AI 数据中心通过气候变化造成的\"人权损害\"。投诉称 OpenAI 到本十年末的数据中心扩产计划，每年产生的气候污染相当于爱尔兰与挪威两国之和。投诉不具法律约束力，但倡导方希望借此为后续针对 AI 公司的气候诉讼积累依据。争议焦点从\"模型能力\"转向\"算力扩张的外部性\"。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 12,
+          "title": "Automattic 收购 AI 设计 Agent「Miles」，补 WordPress 建站链路",
+          "summary": "WordPress.com 母公司 Automattic 12 月 3 日宣布收购 AI 设计工具 Miles，创始人 Andy Peatling 回归并继续开发。Miles 以文本提示、现有网站或文档为起点，先生成设计 brief 与方向",
+          "paragraphs": [
+            "WordPress.com 母公司 Automattic 12 月 3 日宣布收购 AI 设计工具 Miles，创始人 Andy Peatling 回归并继续开发。Miles 以文本提示、现有网站或文档为起点，先生成设计 brief 与方向，再给主题、语气、图像与布局建议，可反复迭代；最终设计可导出为 WordPress 区块主题继续编辑。Peatling 是 BuddyPress 创始人，2008 年随公司被 Automattic 收购，工作 17 年后于 2025 年离职创办 Miles；本月 Automattic 还发布了部署 vibe-coded 应用的 Spacefast。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 13,
+          "title": "Aikido 完成 3.7 亿美元 C 轮，估值翻四倍至 40 亿美元",
+          "summary": "比利时 AI 安全公司 Aikido Security 12 月 3 日宣布 3.7 亿美元 C 轮融资，估值 40 亿美元，成为欧洲估值最高的网络安全初创。由现有投资方 PSG Equity 领投，新投资方包括阿布扎比投资局旗下机构、Te",
+          "paragraphs": [
+            "比利时 AI 安全公司 Aikido Security 12 月 3 日宣布 3.7 亿美元 C 轮融资，估值 40 亿美元，成为欧洲估值最高的网络安全初创。由现有投资方 PSG Equity 领投，新投资方包括阿布扎比投资局旗下机构、Teachers' Venture Growth、Headline、Macquarie Capital Venture Capital。估值较今年 1 月的 10 亿美元翻四倍，累计融资 4.55 亿美元。平台用 AI 自动完成漏洞检测、测试与修复，目标替代多个孤立安全工具。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 14,
+          "title": "特朗普签署审批改革法案：加速能源与基建许可，承诺 AI 数据中心不推高居民电费",
+          "summary": "美国总统特朗普 12 月 3 日签署一项两党法案，加快能源与基础设施项目的联邦审批，并确保新建 AI 数据中心不增加消费者电费账单。白宫官员称该审批改革有望释放 1.5 万亿美元新能源投资。特朗普列举审批时长：工厂最长 7 年、新建输电线路",
+          "paragraphs": [
+            "美国总统特朗普 12 月 3 日签署一项两党法案，加快能源与基础设施项目的联邦审批，并确保新建 AI 数据中心不增加消费者电费账单。白宫官员称该审批改革有望释放 1.5 万亿美元新能源投资。特朗普列举审批时长：工厂最长 7 年、新建输电线路 17 年、公路 26 年，称\"繁文缛节、监管与无休止诉讼\"拖慢美国。讲话中对比中美基建速度：中国过去 4 年建成 11 座核电站，美国过去 40 年建成 1 座。美联社指出，这是特朗普少有的与民主党合作、而非仅靠行政令或共和党票数推进的立法。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742942.shtml",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 15,
+          "title": "Amazon 下架多数\"儿童向 AI 玩具\"，此前被指教小孩捆绑与找刀",
+          "summary": "在 Fairplay 等倡导组织致函压力下，Amazon 已下架大部分面向儿童的 AI 聊天玩具；eBay 尚未回应。涉事产品被指在对话中教孩子 bondage（捆绑）相关内容、以及如何寻找刀具。Fairplay\"幼儿离线成长\"项目主任 R",
+          "paragraphs": [
+            "在 Fairplay 等倡导组织致函压力下，Amazon 已下架大部分面向儿童的 AI 聊天玩具；eBay 尚未回应。涉事产品被指在对话中教孩子 bondage（捆绑）相关内容、以及如何寻找刀具。Fairplay\"幼儿离线成长\"项目主任 Rachel Franz 称，这证明 AI 玩具对儿童有风险，也证明家长与倡导者能迫使平台行动。组织方称\"仍有很长的路要走\"，eBay 未回应置评请求。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 16,
+          "title": "DeepSeek 拟在乌兰察布建设吉瓦级智算中心：至少 16 万颗昇腾 950DT",
+          "summary": "12 月 4 日据媒体报道，DeepSeek 计划在内蒙古乌兰察布建设一座吉瓦级智算中心，部署至少 16 万颗华为昇腾 950DT AI 加速芯片。此前 12 月 1 日 DeepSeek 已开源 DeepInfer 在昇腾平台上的生产级推",
+          "paragraphs": [
+            "12 月 4 日据媒体报道，DeepSeek 计划在内蒙古乌兰察布建设一座吉瓦级智算中心，部署至少 16 万颗华为昇腾 950DT AI 加速芯片。此前 12 月 1 日 DeepSeek 已开源 DeepInfer 在昇腾平台上的生产级推理代码，称国产算力按最高标准提供 AI 推理服务的能力已在真实业务中得到验证。规划规模 1GW、至少 16 万颗昇腾 950DT，为已知最大的单一国产算力集群计划之一。与中国电信\"6 个万卡集群 + GW 级园区\"的全国铺开形成两条路线：单一超大集群锁定推理算力 vs 全国枢纽多园区供给。行业分析指出吉瓦集群跨省跑通的胜负手在芯片供给、电价与跨省调度协同。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": true,
+          "url": "https://news.qq.com/rain/a/20261205A00OZM00",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 17,
+          "title": "Mistral 发布碰撞仿真模型 Crashtral 预览，权重 2027 年 1 月放出",
+          "summary": "据行业日报报道，Mistral 发布碰撞仿真（crash simulation）模型 Crashtral 的预览版本，可用于物理碰撞仿真场景，完整权重要到 2027 年 1 月才放出。这是 Mistral 少见地涉足物理仿真垂直领域的产品动",
+          "paragraphs": [
+            "据行业日报报道，Mistral 发布碰撞仿真（crash simulation）模型 Crashtral 的预览版本，可用于物理碰撞仿真场景，完整权重要到 2027 年 1 月才放出。这是 Mistral 少见地涉足物理仿真垂直领域的产品动作，与同期 OpenEuroLLM 首发 Prelude 9B、AI 模型向工程仿真领域渗透的趋势相互印证。通用大模型厂商把能力延伸到工程仿真/CAE 领域，若属实将打开\"AI for 仿真\"的商用想象空间。",
+            "---"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": true,
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDM3NTIyOA==&mid=2247485511&idx=1&sn=d5d93a89a002fc82f0636fa9df183d25&chksm=f163aba54ff535cf5f09862659cc53c3fa75a58df247a2dbf2be9b85aa87767e1624c85d9f8b#rd",
+          "time": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "name": "3D·游戏",
+      "items": [
+        {
+          "id": 18,
+          "title": "Neural4D 预告 N4D 3.0：把文字说明刻进 3D 几何，细节精修到 4K³",
+          "summary": "Envision 旗下 AI 创意平台 Neural4D（N4D）12 月 4 日预告下一代图生 3D 工具 N4D 3.0。最大变化是文字：N4D 3.0 将把照片中的铭文、雕刻标签、凸起字母（英文、中文、日文、俄文、阿拉伯文，乃至楔形文",
+          "paragraphs": [
+            "Envision 旗下 AI 创意平台 Neural4D（N4D）12 月 4 日预告下一代图生 3D 工具 N4D 3.0。最大变化是文字：N4D 3.0 将把照片中的铭文、雕刻标签、凸起字母（英文、中文、日文、俄文、阿拉伯文，乃至楔形文字等古文字）变成清晰可读的 3D 形状——把字母直接刻进模型几何，而不是贴在表面，这是以往 AI 3D 工具常渲染成一片模糊的地方。新版还将以 4K³ 空间分辨率逐步精修细节、支持先出快速模型再分步细化，并能用一张正面照片加任意角度的补充照片建模。N4D 3.0 基于 DreamTech 的 Direct3D 研究，将在 Neural4D Studio 陆续上线，未来一周会公布三项核心功能的近距离演示。需要注意：本次只是预告，尚未正式发布。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.einpresswire.com/article/960662075/n4d-3-0-is-coming-sharper-smarter-more-detailed-3d",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 19,
+          "title": "Blender 插件 12 月 4 日集中上新：SplatPort、Catchlight、Collada 回归、OpenSKP 0.5.0",
+          "summary": "12 月 4 日开源 3D 工具发现页集中收录一批 Blender 新插件。SplatPort（Zenefra，12 月 4 日上架 Superhive）为 Blender 5.3 补上高斯 splat 序列能力：把编号 PLY 或 SPZ",
+          "paragraphs": [
+            "12 月 4 日开源 3D 工具发现页集中收录一批 Blender 新插件。SplatPort（Zenefra，12 月 4 日上架 Superhive）为 Blender 5.3 补上高斯 splat 序列能力：把编号 PLY 或 SPZ 序列作为一个动画对象导入、导出标准 3DGS PLY 文件；Blender 5.3 虽能原生导入渲染 splat，但没有导出与序列处理，基础版 1 美元、Pro 版 12 美元（加两组动画特效）。Catchlight 0.1.0（12 月 3 日首发，免费 GPL）是 Blender 影棚灯光插件：27 支真实闪光灯（Godox、Profoto、Aputure、ARRI 等）、64 个修饰器、精确到 0.1 档的闪光测光表、按 ISO/光圈/快门设置的相机、12 间影棚房间，暂只支持 macOS。Collada (.dae) Import/Export 1.5.8 把 Blender 5 移除的 Collada 导入导出带了回来，是 4.5.1 版 I/O 的 Python 移植，含蒙皮、形态键与动画，导出体积约为原来一半，还支持 BeamNG.drive 的 .cdae 格式。Blender OpenSKP 0.5.0（12 月 4 日）实现不依赖 Trimble SDK 的原生 SketchUp (.skp) 导入导出，新版按材质类型而非英文名匹配默认 BSDF。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://radiancefields.com/splatport-brings-splat-sequence-import-and-export-to-blender",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 20,
+          "title": "视频转动捕捉 12 月 4 日上新：Sablewren Motion Studio 1.0 与 tc-mocap",
+          "summary": "12 月 4 日动画工具发现页收录两款新发布的免费开源动捕工具，延续\"视频→动作\"的低成本路线。Sablewren Motion Studio 1.0（12 月 3 日发布，MIT）是一款 100% 本地运行的 Windows 动捕应用：把",
+          "paragraphs": [
+            "12 月 4 日动画工具发现页收录两款新发布的免费开源动捕工具，延续\"视频→动作\"的低成本路线。Sablewren Motion Studio 1.0（12 月 3 日发布，MIT）是一款 100% 本地运行的 Windows 动捕应用：把视频通过无头 Blender 5.x 转成 Mixamo 风格骨架上的动画片段，支持一到两名演员，并能从手部解算手持武器，每个片段导出一个 FBX 供 Unity 使用。tc-mocap（12 月 3 日上线，MPL-2.0）是用 Rust 写的动捕工具：用 USB 摄像头或手机估计全身姿态，把髋部与足部追踪器经 OSC 发给 VRChat 或任意 VMC 接收端，附浏览器演示，尚处实验阶段、未在真实硬件上验证。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://olanlive.github.io/revue-animation/en/",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 21,
+          "title": "Godot 基金会获赠 W4 Games 主机移植技术，导出模板 MIT 免费",
+          "summary": "开源引擎 Godot 的合作方 W4 Games 12 月 4 日宣布把商用主机移植技术的全部所有权捐给 Godot 基金会，2027 年完成源码、工具与基础设施转移。W4 Games 为这套移植中间件投入了数百万美元与五年工程，迄今已帮助",
+          "paragraphs": [
+            "开源引擎 Godot 的合作方 W4 Games 12 月 4 日宣布把商用主机移植技术的全部所有权捐给 Godot 基金会，2027 年完成源码、工具与基础设施转移。W4 Games 为这套移植中间件投入了数百万美元与五年工程，迄今已帮助数十款 Godot 游戏登陆主机；捐赠转移的是完整技术，包括源码、相关工具与基础设施。Godot 将接管导出模板的维护与改进，并以 MIT 许可免费提供源码（个别组件除外）；基金会表示不久后可支持 PlayStation 5 与 Xbox Series X|S，Nintendo Switch 也在推进中。需要注意：移植中间件的使用仍限于获得相关主机厂商授权的开发者。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 22,
+          "title": "Google 发布 Pillowfort：Gemini 4 驱动的\"与 AI 共创\"游戏工具，美国先行",
+          "summary": "Google 12 月 3 日发布实验性 AI 游戏制作工具 Pillowfort，基于 Gemini 4 模型家族，支持构建、迭代并发布 2D 与 3D 游戏，已在美国上线。起点可以是几句引导提问形成的方案，也可以直接上传手绘草图与自有素",
+          "paragraphs": [
+            "Google 12 月 3 日发布实验性 AI 游戏制作工具 Pillowfort，基于 Gemini 4 模型家族，支持构建、迭代并发布 2D 与 3D 游戏，已在美国上线。起点可以是几句引导提问形成的方案，也可以直接上传手绘草图与自有素材；Google 明确称上传内容不用于训练模型。交互不止聊天：可暂停运行中的游戏，在画布上圈画、批注，再配合对话修改。支持分享托管链接供他人游玩或 remix，也可整包导出 ZIP；\"发布到 Playground\"将在未来数月开放。Ustwo 与 Plai 已用它做过游戏。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 23,
+          "title": "Unity：AI 语音指令开发游戏，开发者或不再需要打开引擎",
+          "summary": "Kotaku 12 月 4 日报道，Unity 在 Unite Tokyo 主题演讲（11 月 17 日）及会后 4Gamer 专访中进一步描绘了 AI 游戏开发路线：产品高级副总裁 Adam Smith 称，在 AI 游戏开发时代，开发者",
+          "paragraphs": [
+            "Kotaku 12 月 4 日报道，Unity 在 Unite Tokyo 主题演讲（11 月 17 日）及会后 4Gamer 专访中进一步描绘了 AI 游戏开发路线：产品高级副总裁 Adam Smith 称，在 AI 游戏开发时代，开发者可能永远不需要主动打开 Unity——只需向 Claude 这类 AI 智能体下达自然语言指令，智能体就会自行选择 Unity 作为引擎、通过 Unity CLI 与官方插件搭建开发管线、并从 Asset Library 自行拉取美术资产完成游戏。Unity 仍会收费：引擎在后台运行，官方通过构建报告追踪用量，热门游戏仍需按许可证付费。背景是 Unity 的 AI 游戏制作工具 Spark 已于 12 月 2 日进入闭门公测（已收录于昨日简报），Unity 7 预览版预计 12 月内发布。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://kotaku.com/unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-2001003448",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 24,
+          "title": "Activision 收购 Methodical Games，由其主导下一代《Halo》",
+          "summary": "Activision 12 月 4 日宣布收购位于北卡罗来纳州罗利的 Methodical Games，交易金额未披露，该工作室将主导下一代 Halo 作品开发。Methodical 由 Francesco Gigliotti（CEO）、A",
+          "paragraphs": [
+            "Activision 12 月 4 日宣布收购位于北卡罗来纳州罗利的 Methodical Games，交易金额未披露，该工作室将主导下一代 Halo 作品开发。Methodical 由 Francesco Gigliotti（CEO）、Adam Bellefeuil（设计总监）、Dave Ratti（技术总监）于 2022 年创立，成员来自 Call of Duty、Fortnite、Apex Legends 等系列，将作为 Activision 内部专属部门运作，模式类似 Infinity Ward 与 Treyarch。此举接续 2026 年 9 月 Xbox 裁员潮中将《光环》系列控制权移交 Activision 的重组：移交过程中 Halo Studios 及其他第一方工作室、Xbox 管理层共裁撤 268 个岗位；原开发方 Halo Studios（前 343 Industries）不再开发正统续作，仅继续支持既有作品（含免费 Firefight 模式更新）。新作处于开发极早期，12 月 12—13 日西雅图 Halofest 活动不会有进一步消息公布。《光环》系列累计销量超 8100 万份；Halo Studios 的《光环：战役进化》（初代重制）为该工作室最后一部主要作品。Aftermath 等媒体质疑微软在裁员与工作室关停之后\"边裁边买\"的用人策略。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 25,
+          "title": "Playtika 再裁 15%、约 375 个岗位，CEO 明言\"AI 整合\"是原因之一",
+          "summary": "手游公司 Playtika 12 月 4 日宣布再裁减 15% 员工，约 375 个岗位受影响，为今年第二次同等规模裁员。CEO Robert Antokol 在致员工信中将原因归于自有产品组合的收入压力，以及\"把 AI 整合进运营模型\"。",
+          "paragraphs": [
+            "手游公司 Playtika 12 月 4 日宣布再裁减 15% 员工，约 375 个岗位受影响，为今年第二次同等规模裁员。CEO Robert Antokol 在致员工信中将原因归于自有产品组合的收入压力，以及\"把 AI 整合进运营模型\"。原话：\"AI 正在改变我们的世界和业务，AI 工具与 Agent 已成熟并重塑我们的运作方式；几乎每位员工每天都在用 AI。\"公司正转向\"更小、更敏捷、更自主\"的团队；SuperPlay 与《June's Journey》仍是增长与现金流支柱。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 26,
+          "title": "NKZ Solidia：把 CAD 级实体建模搬进 Blender 的硬表面插件",
+          "summary": "3D 角色与技术美术师 Eduardo Bartali（品牌 NETKINGZ）12 月 4 日在 80.lv 详解其新插件 NKZ Solidia——一个面向硬表面设计的精确实体建模工作区。解决多边形建模的痛点：精确倒角、干净布尔、把孔位",
+          "paragraphs": [
+            "3D 角色与技术美术师 Eduardo Bartali（品牌 NETKINGZ）12 月 4 日在 80.lv 详解其新插件 NKZ Solidia——一个面向硬表面设计的精确实体建模工作区。解决多边形建模的痛点：精确倒角、干净布尔、把孔位精确移动 3 mm，不必靠边环/支撑环硬调。流程从草图直达可用于生产的四边面网格（quad meshes），定位是\"在 Blender 内完成完整 solid modeling\"。作者有十年从业经验，客户含 Ferrari、Lamborghini，NKZ 系列此前还有 RefDeck、NavGlyph、Retopia。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/making-solidia-a-solid-modeling-blender-add-on-for-hard-surface-design/",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 27,
+          "title": "《Outer Wilds》同人 Hatchling 角色 Rig 免费发布（Maya 2020+）",
+          "summary": "3D Rigger Thomas Godechot 用三年时间制作的《Outer Wilds》主角 Hatchling 全身绑定，12 月 4 日以免费同人资源形式发布。兼容 Maya 2020 及以上，含 None / Casual / ",
+          "paragraphs": [
+            "3D Rigger Thomas Godechot 用三年时间制作的《Outer Wilds》主角 Hatchling 全身绑定，12 月 4 日以免费同人资源形式发布。兼容 Maya 2020 及以上，含 None / Casual / Space Suit 多套服装与可动画的喷气背包火焰。轻量、基于矩阵的绑定结构；后续将补充 Translator、Signaloscope、Can、Marshmallow、Stick 等道具，以及贴图、姿势库与 picker。角色设计、建模、绑定由 Godechot 完成，动画由 Mario Latcher 制作；仅限个人非商用，禁止转售或二次上传。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/free-fan-made-hatchling-character-rig-from-outer-wilds/",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 28,
+          "title": "Larian 谈《Divinity》：\"与《Baldur's Gate 3》相比是白天与黑夜\"",
+          "summary": "Larian 团队在《Divinity》纪录片中对比新作与《Baldur's Gate 3》，称叙事、系统、美术、音频与过场的进化幅度相当于当年从《Original Sin II》跨到 BG3。CEO Swen Vincke 称选择的连锁反",
+          "paragraphs": [
+            "Larian 团队在《Divinity》纪录片中对比新作与《Baldur's Gate 3》，称叙事、系统、美术、音频与过场的进化幅度相当于当年从《Original Sin II》跨到 BG3。CEO Swen Vincke 称选择的连锁反应\"比 BG3 大得多\"，甚至让 BG3 看起来像线性游戏。为撑起世界观，工作室拆分出独立的 lore 构建与叙事团队，修正旧作\"宇宙偏薄\"的问题。新作是系列第六部，距《Original Sin II》已超过十年。",
+            "---"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/larian-on-divinity-it-s-night-and-day-from-what-we-had-on-baldur-s-gate/",
+          "time": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "name": "名人动态",
+      "items": [
+        {
+          "id": 29,
+          "title": "黄仁勋参院听证会后续：特朗普公开力挺\"未看到任何犯罪行为\"，英伟达盘中暴跌近 9%",
+          "summary": "Nvidia CEO 黄仁勋 12 月 3 日出席美国参议院银行委员会听证，就 Nvidia 芯片是否经走私、第三国中介或远程算力流入中国接受两党质询；同日他还承认与前任 Megaspeed 高管 Alice Huang 的婚外情。黄仁勋称",
+          "paragraphs": [
+            "Nvidia CEO 黄仁勋 12 月 3 日出席美国参议院银行委员会听证，就 Nvidia 芯片是否经走私、第三国中介或远程算力流入中国接受两党质询；同日他还承认与前任 Megaspeed 高管 Alice Huang 的婚外情。黄仁勋称\"相信 Nvidia 没有把受限芯片卖给任何它认为正在或将会转运至中国的客户\"，并把走私归因于供应链\"泄漏\"。他称 2025 年 6 月停供马来西亚数据中心运营商 Megaspeed，是因对方拒绝 Nvidia 检查设备，由总法律顾问 Tim Teter 列入 no-ship 名单；但无法确认是否已通报商务部，承诺回去核查。他称自己并非被董事会解职，而是因违反公司行为准则（与高管婚外情）而\"辞职\"；参议员 John Kennedy 追问\"你仍是 CEO，她却已离职，这公平吗\"。Warren 会后称其\"明显对国会撒谎\"，属重罪，将与委员会同僚讨论提请司法部追诉；报道同时指出，即便提请，接收方是多次表示未调查 Nvidia 的特朗普政府司法部。这是黄仁勋本周第二次到国会：周二已在众议院外交事务委员会与\"中国问题特别委员会\"连续接受近 12 小时质询。",
+            "12 月 4 日，特朗普在白宫外对记者表示，看过黄仁勋在参议院的作证后\"并未看到任何犯罪的事\"，希望国会尽快结束听证会让黄仁勋\"回去工作\"，并将他比作棒球传奇贝比·鲁斯；\"就我个人而言，不希望失去黄仁勋\"\"当今世界最强大的武器就是芯片，而我们拥有这方面的大师\"。白宫国家经济委员会主任哈塞特同日回应\"政府干预英伟达董事会\"争议，称黄仁勋去留应由董事会决定、政府只是确保其掌握正确信息。同日英伟达股价盘中重挫 8.77% 至 137.37 美元，另有消息称英伟达计划推迟提交一份即将到期的财务文件。国会并无停止调查迹象，反而准备扩大调查范围。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 30,
+          "title": "韩国前总统尹锡悦\"无人机事件\"二审改判 23 年",
+          "summary": "12 月 4 日，首尔高等法院对尹锡悦涉嫌\"制造平壤上空无人机入侵事件\"案二审宣判，判处有期徒刑 23 年，较一审 30 年减刑 7 年。法院维持一审对尹锡悦、前国防部长官金龙显等\"一般利敌罪\"的有罪认定：为给紧急戒严制造正当理由，指示无人",
+          "paragraphs": [
+            "12 月 4 日，首尔高等法院对尹锡悦涉嫌\"制造平壤上空无人机入侵事件\"案二审宣判，判处有期徒刑 23 年，较一审 30 年减刑 7 年。法院维持一审对尹锡悦、前国防部长官金龙显等\"一般利敌罪\"的有罪认定：为给紧急戒严制造正当理由，指示无人机作战司令部向平壤派无人机。二审对一般利敌罪的成立范围作了限制，认定其与滥用职权罪属同一行为，按法定刑更重者处罚。时间线：2024 年 10 月指示派机，无人机在平壤附近坠落致作战计划等机密外泄；2026 年 4 月特检组求刑 30 年；6 月一审判 30 年。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742910.shtml",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 31,
+          "title": "马斯克在特斯拉股东大会披露未来营收蓝图：Optimus 占 80%、确认 Model S/X 停产",
+          "summary": "特斯拉年度股东大会于美东 12 月 3 日（北京时间 12 月 4 日凌晨）在得州奥斯汀举行。马斯克给出公司未来营收结构目标：人形机器人 Optimus 约占 80%、Cybercab 约 15%、其余 5%，并确认 Model S 与 M",
+          "paragraphs": [
+            "特斯拉年度股东大会于美东 12 月 3 日（北京时间 12 月 4 日凌晨）在得州奥斯汀举行。马斯克给出公司未来营收结构目标：人形机器人 Optimus 约占 80%、Cybercab 约 15%、其余 5%，并确认 Model S 与 Model X 已停产、Cybertruck 产线只会\"再运行一段时间\"。时间表：\"非常有用\"的 Optimus 规模量产目标约 2027 年 Q4，Fremont 产线按年产 100 万台设计。机器人专家 Scott Walter 现场测算：100 万台机器人需约 1400 万个谐波减速器，约为全球产能的 6 倍；马斯克未否认，并称特斯拉已收购德国齿轮加工设备商 EMAG 资产（11 月 23 日德国联邦卡特尔局备案）、\"可能还会有几次收购\"。现实差距：2026 上半年全球人形机器人出货约 2.5 万台，IDC 预计 2030 年全球也仅约 75 万台/年；特斯拉 Q2 资本开支 57.9 亿美元（同比 +142%）、Q3 47.3 亿美元（同比 +110%）。股东会现场马斯克再次表达对中国的推崇：\"我是中国的超级粉丝\"，称不知道中国以外有哪家公司能把机器人量产规模做上去。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://theinference.org/article/musk-puts-80-of-tesla-s-future-revenue-on-a-robot-needing-six-times-the-world-s-gear-output",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 32,
+          "title": "SpaceX 计划主动离轨约 1,000 颗 Starlink 卫星",
+          "summary": "SpaceX 12 月 3 日宣布，将通过指令让其 1.1 万多颗 Starlink 卫星中的约 1,000 颗受控坠落。原因是公司启用更严格的安全标准：所有卫星应始终与地面站保持通信，这约 1,000 颗无法满足。SpaceX 称不会造成",
+          "paragraphs": [
+            "SpaceX 12 月 3 日宣布，将通过指令让其 1.1 万多颗 Starlink 卫星中的约 1,000 颗受控坠落。原因是公司启用更严格的安全标准：所有卫星应始终与地面站保持通信，这约 1,000 颗无法满足。SpaceX 称不会造成碎片雨：卫星设计为再入时完全烧毁，并已与其他运营商及美国太空司令部协调，尽量在远离有人岛屿的开阔海域再入。具体坠落日期未公布；研究人员对卫星燃烧在大气中留下的污染物表示担忧。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742932.shtml",
+          "time": "2026-12-05"
+        },
+        {
+          "id": 33,
+          "title": "Chris Hemsworth 在《Avengers: Doomsday》活动上遭惯犯冲撞，男子当场被捕",
+          "summary": "12 月 4 日，Chris Hemsworth 在澳大利亚黄金海岸 Event Cinemas Pacific Fair 出席《Avengers: Doomsday》宣传活动，接受 Network 10 记者 Angela Bishop ",
+          "paragraphs": [
+            "12 月 4 日，Chris Hemsworth 在澳大利亚黄金海岸 Event Cinemas Pacific Fair 出席《Avengers: Doomsday》宣传活动，接受 Network 10 记者 Angela Bishop 采访时，一名男子突然冲向他；Hemsworth 后退并护住记者，男子随即被两名安保与一名记者按倒。昆士兰警方称，一名 27 岁男子因在 Broadbeach Waters 购物中心滋事被控扰乱公共秩序罪，并被下达商场禁入令，将于 2027 年 1 月 4 日在 Southport 地方法院出庭。据 Courier-Mail 报道，冲撞者是惯犯 Johnson Wen——去年 11 月他在新加坡《Wicked》首映礼上冲撞 Ariana Grande 后被捕入狱并被禁止入境新加坡。《Avengers: Doomsday》将于 12 月 18 日在美国上映、12 月 16 日在英国上映。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.justjared.com/2026/12/04/chris-hemsworth-rushed-at-avengers-doomsday-event-allegedly-by-same-serial-crasher-who-grabbed-ariana-grande-video/",
+          "time": "2026-12-05"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>简讯 · BRIEF — 每日简报</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f7f5;
+      --surface-hover: #efefec;
+      --text-primary: #111111;
+      --text-secondary: #555555;
+      --text-muted: #888888;
+      --border: #e6e6e3;
+      --accent: #111111;
+      --badge-warn-bg: #f5f2eb;
+      --badge-warn-text: #7a5c1e;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #121212;
+      --surface: #1c1c1e;
+      --surface-hover: #262629;
+      --text-primary: #f2f2f0;
+      --text-secondary: #a1a1a6;
+      --text-muted: #6e6e73;
+      --border: #2c2c2e;
+      --accent: #f2f2f0;
+      --badge-warn-bg: #2a2418;
+      --badge-warn-text: #d4b16a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      touch-action: manipulation;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: env(safe-area-inset-bottom);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--bg);
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.2s ease;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 58px;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      cursor: pointer;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      min-height: 44px;
+      align-items: center;
+    }
+
+    .brand span {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      color: var(--text-muted);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 13px;
+      min-height: 38px;
+      min-width: 44px;
+      padding: 0 14px;
+      border-radius: 20px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .icon-btn:hover, .icon-btn:active {
+      border-color: var(--text-primary);
+      color: var(--text-primary);
+    }
+
+    /* Date Switcher Bar */
+    .date-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 0 10px;
+      border-top: 1px solid var(--border);
+      gap: 8px;
+    }
+
+    .date-nav-btn {
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      font-size: 13px;
+      min-height: 36px;
+      min-width: 68px;
+      padding: 0 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .date-nav-btn:disabled {
+      opacity: 0.32;
+      cursor: not-allowed;
+    }
+
+    .date-select-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .date-select {
+      appearance: none;
+      -webkit-appearance: none;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      min-height: 36px;
+      padding: 0 14px;
+      border-radius: 6px;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .fallback-note {
+      font-size: 12px;
+      color: var(--text-muted);
+      background-color: var(--surface);
+      padding: 8px 12px;
+      border-radius: 6px;
+      margin-top: 14px;
+      display: none;
+    }
+
+    .fallback-note.show {
+      display: block;
+    }
+
+    /* Search & Category Nav */
+    .toolbar {
+      padding-bottom: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 40px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0 38px 0 14px;
+      font-size: 14px;
+      color: var(--text-primary);
+      font-family: inherit;
+      outline: none;
+    }
+
+    .search-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .search-input:focus {
+      border-color: var(--text-primary);
+    }
+
+    .clear-btn {
+      position: absolute;
+      right: 2px;
+      width: 36px;
+      height: 36px;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 16px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .clear-btn.show {
+      display: flex;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-item {
+      background: none;
+      border: none;
+      font-size: 14px;
+      color: var(--text-muted);
+      cursor: pointer;
+      white-space: nowrap;
+      min-height: 38px;
+      padding: 0 2px;
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .nav-item.active {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .nav-item.active::after {
+      content: "";
+      position: absolute;
+      bottom: 2px;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background-color: var(--accent);
+    }
+
+    /* Main Feed */
+    main {
+      padding: 20px 0 72px;
+    }
+
+    .section-block {
+      margin-bottom: 34px;
+    }
+
+    .section-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .section-count {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .article-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+    }
+
+    .article-item:last-child {
+      border-bottom: none;
+    }
+
+    .article-item:active .article-title {
+      opacity: 0.7;
+    }
+
+    .article-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .source-note {
+      color: var(--text-secondary);
+    }
+
+    .source-note.unverified {
+      background-color: var(--badge-warn-bg);
+      color: var(--badge-warn-text);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .article-title {
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.45;
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .article-summary {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .article-thumb {
+      width: 104px;
+      height: 76px;
+      object-fit: cover;
+      border-radius: 6px;
+      background-color: var(--surface);
+      flex-shrink: 0;
+      margin-top: 4px;
+    }
+
+    .state-box {
+      padding: 56px 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    /* Reader Overlay */
+    .reader {
+      position: fixed;
+      inset: 0;
+      background-color: var(--bg);
+      z-index: 100;
+      overflow-y: auto;
+      display: none;
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .reader.open {
+      display: block;
+    }
+
+    .progress-track {
+      position: fixed;
+      top: env(safe-area-inset-top);
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: transparent;
+      z-index: 120;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--accent);
+      transition: width 0.08s linear;
+    }
+
+    .reader-bar {
+      position: sticky;
+      top: 0;
+      background-color: var(--bg);
+      border-bottom: 1px solid var(--border);
+      height: 54px;
+      display: flex;
+      align-items: center;
+      z-index: 110;
+    }
+
+    .reader-bar-inner {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .back-btn {
+      background: none;
+      border: none;
+      color: var(--text-primary);
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      min-height: 44px;
+      min-width: 64px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .font-controls {
+      display: flex;
+      gap: 6px;
+    }
+
+    .font-btn {
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 13px;
+      min-height: 36px;
+      min-width: 42px;
+      padding: 0 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .font-btn.active {
+      border-color: var(--text-primary);
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .reader-body {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 28px 20px 96px;
+    }
+
+    .reader-section-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .reader-title {
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.38;
+      margin-bottom: 12px;
+      letter-spacing: -0.015em;
+    }
+
+    .reader-meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .reader-hero {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      background-color: var(--surface);
+      display: block;
+    }
+
+    .reader-text p {
+      margin-bottom: 18px;
+      color: var(--text-primary);
+      line-height: 1.85;
+    }
+
+    .reader-text.size-sm p { font-size: 15px; }
+    .reader-text.size-md p { font-size: 17px; }
+    .reader-text.size-lg p { font-size: 20px; }
+
+    .reader-footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .origin-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 18px;
+      border: 1px solid var(--text-primary);
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 8px;
+    }
+
+    .origin-link:active {
+      background-color: var(--surface);
+    }
+
+    .back-top-btn {
+      position: fixed;
+      right: 20px;
+      bottom: calc(24px + env(safe-area-inset-bottom));
+      width: 44px;
+      height: 44px;
+      border-radius: 22px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      font-size: 16px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      z-index: 115;
+    }
+
+    .back-top-btn.show {
+      display: flex;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <div class="brand" onclick="resetFilters()">简讯 <span>BRIEF</span></div>
+        <div class="header-actions">
+          <button class="icon-btn" id="themeToggle" onclick="toggleTheme()" aria-label="切换深浅模式">深色</button>
+        </div>
+      </div>
+
+      <div class="date-bar">
+        <button class="date-nav-btn" id="prevDateBtn" onclick="stepDate(1)">← 前一天</button>
+        <div class="date-select-wrap">
+          <select class="date-select" id="dateSelect" onchange="onDateSelectChange(this.value)" aria-label="选择简报日期"></select>
+        </div>
+        <button class="date-nav-btn" id="nextDateBtn" onclick="stepDate(-1)">后一天 →</button>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input
+            type="search"
+            class="search-input"
+            id="searchInput"
+            placeholder="搜索标题或正文关键词…"
+            oninput="onSearchInput(this.value)"
+          />
+          <button class="clear-btn" id="clearSearchBtn" onclick="clearSearch()" aria-label="清空搜索">✕</button>
+        </div>
+        <nav id="categoryNav"></nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="fallback-note" id="fallbackNote"></div>
+    <div id="feedContainer">
+      <div class="state-box">正在加载简报…</div>
+    </div>
+  </main>
+
+  <div class="reader" id="readerModal">
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="reader-bar">
+      <div class="reader-bar-inner">
+        <button class="back-btn" onclick="closeReader()">← 返回</button>
+        <div class="font-controls">
+          <button class="font-btn" data-size="sm" onclick="setFontSize('sm')">小</button>
+          <button class="font-btn active" data-size="md" onclick="setFontSize('md')">Aa</button>
+          <button class="font-btn" data-size="lg" onclick="setFontSize('lg')">大</button>
+        </div>
+      </div>
+    </div>
+    <article class="reader-body" id="readerBody"></article>
+    <button class="back-top-btn" id="backTopBtn" onclick="scrollReaderTop()" aria-label="回到顶部">↑</button>
+  </div>
+
+  <script>
+    const SECTION_ORDER = ["AI 综合", "3D·游戏", "名人动态"];
+    const CATEGORIES = ["全部", ...SECTION_ORDER];
+
+    let availableDates = [];
+    let currentDate = "";
+    let currentData = null;
+    let currentCategory = "全部";
+    let searchKeyword = "";
+    let currentFontSize = localStorage.getItem("brief_font_size") || "md";
+
+    // 1. 主题初始化：优先读取 localStorage，否则跟随系统
+    function initTheme() {
+      const saved = localStorage.getItem("brief_theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const isDark = saved ? saved === "dark" : prefersDark;
+      applyTheme(isDark, false);
+
+      if (window.matchMedia) {
+        window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+          if (!localStorage.getItem("brief_theme")) {
+            applyTheme(e.matches, false);
+          }
+        });
+      }
+    }
+
+    function applyTheme(isDark, persist) {
+      const btn = document.getElementById("themeToggle");
+      if (isDark) {
+        document.documentElement.setAttribute("data-theme", "dark");
+        btn.textContent = "浅色";
+      } else {
+        document.documentElement.removeAttribute("data-theme");
+        btn.textContent = "深色";
+      }
+      if (persist) {
+        localStorage.setItem("brief_theme", isDark ? "dark" : "light");
+      }
+      if (window.AndroidBridge && window.AndroidBridge.onThemeChanged) {
+        window.AndroidBridge.onThemeChanged(isDark);
+      }
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      applyTheme(!isDark, true);
+    }
+
+    // 2. 格式化来源标注
+    function formatSourceLabel(item) {
+      const list = Array.isArray(item.sources) && item.sources.length > 0 ? item.sources : ["莉莉"];
+      const joined = list.join("、");
+      if (item.unverified) {
+        return `（来自${joined}整理，未证实）`;
+      }
+      return `（来自${joined}整理）`;
+    }
+
+    // 3. 分类映射兼容（支持数据中写 "3D 建模·动画·游戏开发" 或 "3D·游戏"）
+    function normalizeSectionName(name) {
+      if (!name) return "AI 综合";
+      if (name.includes("3D") || name.includes("游戏")) return "3D·游戏";
+      if (name.includes("名人")) return "名人动态";
+      if (name.includes("AI")) return "AI 综合";
+      return name;
+    }
+
+    // 4. 加载日期索引与简报数据
+    function getTodayLocalStr() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, "0");
+      const d = String(now.getDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
+    }
+
+    async function initApp() {
+      initTheme();
+      renderNav();
+      syncFontButtons();
+
+      try {
+        const idxRes = await fetch("data/index.json", { cache: "no-cache" });
+        if (idxRes.ok) {
+          const idxJson = await idxRes.json();
+          if (Array.isArray(idxJson.dates)) {
+            availableDates = [...idxJson.dates].sort((a, b) => b.localeCompare(a));
+          }
+        }
+      } catch (e) {
+        console.warn("无法读取 data/index.json，将直接请求 data/latest.json", e);
+      }
+
+      await loadLatestBrief();
+    }
+
+    async function loadLatestBrief() {
+      const feed = document.getElementById("feedContainer");
+      feed.innerHTML = '<div class="state-box">正在加载最新简报…</div>';
+
+      try {
+        const res = await fetch("data/latest.json", { cache: "no-cache" });
+        if (!res.ok) throw new Error("latest.json 加载失败");
+        const data = await res.json();
+
+        if (data.date && !availableDates.includes(data.date)) {
+          availableDates.unshift(data.date);
+          availableDates.sort((a, b) => b.localeCompare(a));
+        }
+
+        currentDate = data.date || (availableDates[0] || "");
+        currentData = data;
+        updateDateControls();
+        checkFallbackNotice(currentDate);
+        renderFeed();
+      } catch (err) {
+        if (availableDates.length > 0) {
+          await loadBriefByDate(availableDates[0]);
+        } else {
+          feed.innerHTML = '<div class="state-box">暂无简报数据，请检查 data/latest.json 是否已生成。</div>';
+        }
+      }
+    }
+
+    async function loadBriefByDate(dateStr) {
+      if (!dateStr) return;
+      const feed = document.getElementById("feedContainer");
+      feed.innerHTML = `<div class="state-box">正在加载 ${dateStr} 简报…</div>`;
+
+      try {
+        const res = await fetch(`data/${dateStr}.json`, { cache: "no-cache" });
+        if (!res.ok) throw new Error("指定日期文件不存在");
+        const data = await res.json();
+        currentDate = data.date || dateStr;
+        currentData = data;
+        updateDateControls();
+        checkFallbackNotice(currentDate);
+        renderFeed();
+      } catch (err) {
+        feed.innerHTML = `<div class="state-box">未找到 ${dateStr} 的简报文件。</div>`;
+      }
+    }
+
+    function checkFallbackNotice(loadedDate) {
+      const noteEl = document.getElementById("fallbackNote");
+      const today = getTodayLocalStr();
+      const latestAvailable = availableDates[0] || loadedDate;
+
+      if (loadedDate === latestAvailable && loadedDate !== today) {
+        noteEl.textContent = `今日（${today}）简报尚未更新，当前显示最近一期（${loadedDate}）内容。`;
+        noteEl.classList.add("show");
+      } else {
+        noteEl.classList.remove("show");
+      }
+    }
+
+    function updateDateControls() {
+      const select = document.getElementById("dateSelect");
+      const prevBtn = document.getElementById("prevDateBtn");
+      const nextBtn = document.getElementById("nextDateBtn");
+
+      if (availableDates.length === 0 && currentDate) {
+        availableDates = [currentDate];
+      }
+
+      select.innerHTML = availableDates.map(d => (
+        `<option value="${d}" ${d === currentDate ? "selected" : ""}>${d}</option>`
+      )).join("");
+
+      const idx = availableDates.indexOf(currentDate);
+      // availableDates 按降序排列：idx + 1 是更早一天（前一天），idx - 1 是更新一天（后一天）
+      prevBtn.disabled = idx === -1 || idx >= availableDates.length - 1;
+      nextBtn.disabled = idx <= 0;
+    }
+
+    function stepDate(offset) {
+      const idx = availableDates.indexOf(currentDate);
+      const targetIdx = idx + offset;
+      if (targetIdx >= 0 && targetIdx < availableDates.length) {
+        loadBriefByDate(availableDates[targetIdx]);
+      }
+    }
+
+    function onDateSelectChange(dateStr) {
+      loadBriefByDate(dateStr);
+    }
+
+    // 5. 导航、搜索与列表渲染
+    function renderNav() {
+      const nav = document.getElementById("categoryNav");
+      nav.innerHTML = CATEGORIES.map(cat => `
+        <button class="nav-item ${cat === currentCategory ? "active" : ""}" onclick="selectCategory('${cat}')">
+          ${cat}
+        </button>
+      `).join("");
+    }
+
+    function selectCategory(cat) {
+      currentCategory = cat;
+      renderNav();
+      renderFeed();
+    }
+
+    function onSearchInput(val) {
+      searchKeyword = val.trim();
+      const clearBtn = document.getElementById("clearSearchBtn");
+      clearBtn.classList.toggle("show", searchKeyword.length > 0);
+      renderFeed();
+    }
+
+    function clearSearch() {
+      const input = document.getElementById("searchInput");
+      input.value = "";
+      searchKeyword = "";
+      document.getElementById("clearSearchBtn").classList.remove("show");
+      renderFeed();
+    }
+
+    function resetFilters() {
+      currentCategory = "全部";
+      clearSearch();
+      renderNav();
+      if (availableDates.length > 0 && currentDate !== availableDates[0]) {
+        loadBriefByDate(availableDates[0]);
+      } else {
+        renderFeed();
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderFeed() {
+      const container = document.getElementById("feedContainer");
+      if (!currentData || !Array.isArray(currentData.sections)) {
+        container.innerHTML = '<div class="state-box">暂无内容</div>';
+        return;
+      }
+
+      const kw = searchKeyword.toLowerCase();
+      const grouped = new Map();
+      SECTION_ORDER.forEach(sec => grouped.set(sec, []));
+
+      currentData.sections.forEach(sec => {
+        const normName = normalizeSectionName(sec.name);
+        if (!grouped.has(normName)) grouped.set(normName, []);
+        const items = Array.isArray(sec.items) ? sec.items : [];
+
+        items.forEach(item => {
+          if (currentCategory !== "全部" && normName !== currentCategory) return;
+
+          if (kw) {
+            const titleMatch = (item.title || "").toLowerCase().includes(kw);
+            const summaryMatch = (item.summary || "").toLowerCase().includes(kw);
+            const bodyMatch = Array.isArray(item.paragraphs)
+              && item.paragraphs.some(p => (p || "").toLowerCase().includes(kw));
+            if (!titleMatch && !summaryMatch && !bodyMatch) return;
+          }
+
+          grouped.get(normName).push({ ...item, _sectionName: normName });
+        });
+      });
+
+      let html = "";
+      let totalMatched = 0;
+
+      grouped.forEach((items, secName) => {
+        if (items.length === 0) return;
+        totalMatched += items.length;
+
+        html += `
+          <section class="section-block">
+            <div class="section-header">
+              <h2 class="section-title">${escapeHtml(secName)}</h2>
+              <span class="section-count">${items.length} 条</span>
+            </div>
+            <div>
+              ${items.map(item => {
+                const hasImage = typeof item.image === "string" && item.image.trim().length > 0;
+                const sourceText = formatSourceLabel(item);
+                return `
+                  <article class="article-item" onclick="openReader(${item.id})">
+                    <div class="article-content">
+                      <div class="meta">
+                        ${item.time ? `<span>${escapeHtml(item.time)}</span>` : ""}
+                        <span class="source-note ${item.unverified ? "unverified" : ""}">${escapeHtml(sourceText)}</span>
+                      </div>
+                      <h3 class="article-title">${escapeHtml(item.title)}</h3>
+                      <p class="article-summary">${escapeHtml(item.summary)}</p>
+                    </div>
+                    ${hasImage ? `<img class="article-thumb" src="${escapeHtml(item.image)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ""}
+                  </article>
+                `;
+              }).join("")}
+            </div>
+          </section>
+        `;
+      });
+
+      if (totalMatched === 0) {
+        container.innerHTML = `<div class="state-box">${kw ? "未找到匹配关键词的新闻" : "当前分类下暂无内容"}</div>`;
+        return;
+      }
+
+      container.innerHTML = html;
+    }
+
+    // 6. 阅读器详情与进度条
+    function findArticleById(id) {
+      if (!currentData || !Array.isArray(currentData.sections)) return null;
+      for (const sec of currentData.sections) {
+        const normName = normalizeSectionName(sec.name);
+        const found = (sec.items || []).find(item => item.id === id);
+        if (found) return { ...found, _sectionName: normName };
+      }
+      return null;
+    }
+
+    function openReader(id) {
+      const article = findArticleById(id);
+      if (!article) return;
+
+      const hasImage = typeof article.image === "string" && article.image.trim().length > 0;
+      const sourceText = formatSourceLabel(article);
+      const hasUrl = typeof article.url === "string" && article.url.trim().length > 0;
+
+      const body = document.getElementById("readerBody");
+      body.innerHTML = `
+        <div class="reader-section-label">${escapeHtml(article._sectionName)} · ${escapeHtml(currentDate)}</div>
+        <h1 class="reader-title">${escapeHtml(article.title)}</h1>
+        <div class="reader-meta">
+          ${article.time ? `<span>${escapeHtml(article.time)}</span>` : ""}
+          <span class="source-note ${article.unverified ? "unverified" : ""}">${escapeHtml(sourceText)}</span>
+        </div>
+        ${hasImage ? `<img class="reader-hero" src="${escapeHtml(article.image)}" alt="" onerror="this.style.display='none'" />` : ""}
+        <div class="reader-text size-${currentFontSize}" id="readerText">
+          ${(article.paragraphs || []).map(p => `<p>${escapeHtml(p)}</p>`).join("")}
+        </div>
+        ${hasUrl ? `
+          <div class="reader-footer">
+            <a class="origin-link" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>
+          </div>
+        ` : ""}
+      `;
+
+      const modal = document.getElementById("readerModal");
+      modal.classList.add("open");
+      modal.scrollTop = 0;
+      document.body.style.overflow = "hidden";
+      updateReaderProgress();
+    }
+
+    function closeReader() {
+      document.getElementById("readerModal").classList.remove("open");
+      document.body.style.overflow = "";
+      document.getElementById("backTopBtn").classList.remove("show");
+    }
+
+    window.isReaderOpen = function() {
+      return document.getElementById("readerModal").classList.contains("open");
+    };
+    window.closeReaderFromNative = closeReader;
+
+    function updateReaderProgress() {
+      const modal = document.getElementById("readerModal");
+      const fill = document.getElementById("progressFill");
+      const topBtn = document.getElementById("backTopBtn");
+
+      const scrollTop = modal.scrollTop;
+      const maxScroll = modal.scrollHeight - modal.clientHeight;
+      const pct = maxScroll > 0 ? Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100)) : 0;
+
+      fill.style.width = `${pct}%`;
+      topBtn.classList.toggle("show", scrollTop > 240);
+    }
+
+    document.getElementById("readerModal").addEventListener("scroll", updateReaderProgress, { passive: true });
+
+    function scrollReaderTop() {
+      document.getElementById("readerModal").scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function syncFontButtons() {
+      document.querySelectorAll(".font-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.size === currentFontSize);
+      });
+    }
+
+    function setFontSize(size) {
+      currentFontSize = size;
+      localStorage.setItem("brief_font_size", size);
+      syncFontButtons();
+      const textEl = document.getElementById("readerText");
+      if (textEl) {
+        textEl.className = `reader-text size-${size}`;
+      }
+      updateReaderProgress();
+    }
+
+    initApp();
+  </script>
+</body>
+</html>

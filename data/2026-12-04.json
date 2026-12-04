@@ -1,0 +1,687 @@
+{
+  "date": "2026-12-04",
+  "sections": [
+    {
+      "name": "AI 综合",
+      "items": [
+        {
+          "id": 1,
+          "title": "Google 发布 Gemini 4 Live：首音频 0.39 秒，主动开口的\"主动视频\"",
+          "summary": "Google 12 月 2 日发布 Gemini 4 Live 与 Gemini 4 Live Translate，同步上线 Gemini app、Google Translate、Google Meet、Search Live、AI St",
+          "paragraphs": [
+            "Google 12 月 2 日发布 Gemini 4 Live 与 Gemini 4 Live Translate，同步上线 Gemini app、Google Translate、Google Meet、Search Live、AI Studio 与 Antigravity；智能眼镜 12 月 10 日开卖。首音频延迟 0.39 秒，比 Gemini 3.8 Live 快 3 倍以上；Tau Voice v2 多步语音任务完成率 79.6%（前代 65.1%）。\"主动视频\"持续看摄像头或屏幕画面，只在场景变化时主动开口，无障碍服务 Aira 已在试用。开发者可调 thinking level、用 2,000+ 预设音色；每条音频流带 SynthID 水印；Live Translate 翻译起播从 3 秒以上降到 2 秒内，S2S 翻译质量得分 0.64（前代 0.54）。"
+          ],
+          "sources": [
+            "豆包",
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 2,
+          "title": "NSA 敦促立即迁移后量子加密，八大科技公司联合背书",
+          "summary": "美国国家安全局 12 月 2 日发布公告，要求国家安全系统\"立即加速\"向后量子密码学迁移。触发因素不同寻常：多家前沿 AI 公司向美国政府披露了影响现有密码系统安全的新发现，NSA 与 CISA、白宫国家网络主任办公室称这些进展目前\"不构成",
+          "paragraphs": [
+            "美国国家安全局 12 月 2 日发布公告，要求国家安全系统\"立即加速\"向后量子密码学迁移。触发因素不同寻常：多家前沿 AI 公司向美国政府披露了影响现有密码系统安全的新发现，NSA 与 CISA、白宫国家网络主任办公室称这些进展目前\"不构成直接而广泛的威胁\"，但与量子计算威胁叠加后必须加速行动。八家公司同日联合背书 NIST 后量子标准。公告列出六项行动：盘点密码资产、升级至 TLS 1.3、建立后量子证书体系、重发依赖 deprecated 算法的证书、应用厂商后量子更新、隔离无法升级的系统；新采购系统须自 2027 年起支持 CNSA 2.0，旧系统 2030 年前淘汰。密码学家 Filippo Valsorda 指出，公告要求盘点除 P-384/P-521 外的所有椭圆曲线，暗示广泛使用的 P-256 与 X25519\"可能已被攻破或远比想象中脆弱\"，但 NSA 未予证实。最接近的公开线索是 Anthropic 11 月 30 日发表的四篇格密码学论文：未发布的 Claude 模型发现了针对结构化格的量子算法。"
+          ],
+          "sources": [
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 3,
+          "title": "Jeff Dean 的 Discovery Loop 完成 12 亿美元种子轮",
+          "summary": "前 Google 首席科学家 Jeff Dean 12 月 2 日宣布，其 8 月离职后创立的 AI 科研公司 Discovery Loop 已完成 12 亿美元种子轮融资，由 Radical Ventures 与 Khosla Ventu",
+          "paragraphs": [
+            "前 Google 首席科学家 Jeff Dean 12 月 2 日宣布，其 8 月离职后创立的 AI 科研公司 Discovery Loop 已完成 12 亿美元种子轮融资，由 Radical Ventures 与 Khosla Ventures 领投，Alphabet、Lightspeed、Kleiner Perkins 参投，另有 200 多位个人投资者，包括 Geoffrey Hinton、Yann LeCun、Jennifer Doudna、李飞飞与 Vint Cerf。公司由 Dean 与 Sanjay Ghemawat、Quoc Le、Oriol Vinyals 共同创立，为公益公司，目标是用 AI 自动开展科学研究。团队已从 4 位创始人扩张至 43 人，自研了整套基础设施，自称\"人均生产力至少是其他地方的 10 倍\"。估值未披露；12 亿美元是本轮最终总额。另有市场传闻称估值高达 500 亿美元，《金融时报》援引知情人士驳斥称\"严重失实\"，未证实。"
+          ],
+          "sources": [
+            "Gemini",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 4,
+          "title": "OpenAI Dots 向全球 Plus 用户开放",
+          "summary": "OpenAI 12 月 2 日宣布，常驻个人 AI 助手 Dots 从限量测试扩到全球 ChatGPT Plus、Pro、Business 与 Enterprise，并首次覆盖欧洲经济区、英国与瑞士。每个 dot 有独立虚拟电脑，可调用 1",
+          "paragraphs": [
+            "OpenAI 12 月 2 日宣布，常驻个人 AI 助手 Dots 从限量测试扩到全球 ChatGPT Plus、Pro、Business 与 Enterprise，并首次覆盖欧洲经济区、英国与瑞士。每个 dot 有独立虚拟电脑，可调用 10,000+ 插件（Slack、Google Drive、Gmail、OpenTable、Figma、Atlassian、Instacart 等），能订位、买菜、代写邮件、监控页面变化；新增活动视图可随时中止任务；可通过 1Password 等密码管理器代登录；美国 Plus 用户可用 ChatGPT Wallet 让 dot 直接付款（逐笔确认）。同步推出重新设计的 ChatGPT 移动端界面与隐私中心；旧版 Advanced Voice 与 Standard Voice 将于 12 月 11 日停用，语音统一为 GPT-Live。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 5,
+          "title": "OpenAI 发布安全专用模型 GPT-6.2 Cyber，并联合 Salesforce 推出 ChatGPTforce",
+          "summary": "OpenAI 在 AWS re:Invent 宣布推出网络安全专用模型 GPT-6.2 Cyber，通过 OpenAI API、Codex 与 Amazon Bedrock 向受信任安全项目 Daybreak 合格客户开放，并出资最高 2,",
+          "paragraphs": [
+            "OpenAI 在 AWS re:Invent 宣布推出网络安全专用模型 GPT-6.2 Cyber，通过 OpenAI API、Codex 与 Amazon Bedrock 向受信任安全项目 Daybreak 合格客户开放，并出资最高 2,500 万美元 AWS 算力抵扣金资助关键基础设施安全团队；同日与 Salesforce 推出 ChatGPTforce。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://www.apidog.com/blog/gpt-6-2-cyber/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 6,
+          "title": "欧盟 AI Act 两项禁令生效，委员会同步对应用商店与搜索引擎发信息请求",
+          "summary": "12 月 2 日起，欧盟 AI Act 禁止在欧盟投放、使用生成非自愿性私密影像（含\"脱衣\"应用）与儿童性虐待内容的 AI 系统；欧盟委员会同日依据《数字服务法》向 Google Play、Apple App Store、Google Se",
+          "paragraphs": [
+            "12 月 2 日起，欧盟 AI Act 禁止在欧盟投放、使用生成非自愿性私密影像（含\"脱衣\"应用）与儿童性虐待内容的 AI 系统；欧盟委员会同日依据《数字服务法》向 Google Play、Apple App Store、Google Search 与 Meta 发出信息请求，要求说明是否评估了助长性别暴力的风险、如何阻止包括未成年人在内的用户下载非法应用。罚则上限为 3,500 万欧元或全球年营业额 7%。同日还有一条技术义务到期：2026 年 8 月 2 日前已上市的生成式系统，机器可读标注（元数据/水印）的过渡期在 12 月 2 日结束。这是 AI Act 第一次把\"生成什么内容\"本身列为禁用实践，而不是事后要求标注。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 7,
+          "title": "Tesla 取消车载芯片 AI4.5：卡在内存带宽，马斯克拍板放弃",
+          "summary": "据 The Information 12 月 2 日报道，Tesla 已取消原计划用于 FSD 的下一代车载芯片 AI4.5，直接原因是开发中遇到内存带宽瓶颈。AI4.5 本是把单颗 SoC 内存从 16GB 提到 32GB 的过渡升级，1",
+          "paragraphs": [
+            "据 The Information 12 月 2 日报道，Tesla 已取消原计划用于 FSD 的下一代车载芯片 AI4.5，直接原因是开发中遇到内存带宽瓶颈。AI4.5 本是把单颗 SoC 内存从 16GB 提到 32GB 的过渡升级，11 月因内存涨价已下调到 24GB；现在评估把为 Optimus 与数据中心设计的 AI5（96GB 内存）/ AI6（144GB）改造上车，但车规功能安全与功耗都是硬约束，尚无定论。报道称 Tesla 与 Samsung 有 165 亿美元代工协议；消息出来后特斯拉盘后跌 0.37%。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.nst.com.my/business/corporate/2026/12/1591263/tesla-scraps-ai45-chip-over-memory-bandwidth-issues",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 8,
+          "title": "上海创智学院学生团队发布 266B 开源基座 Nex N3-266B-Base",
+          "summary": "12 月 2 日，上海创智学院发布从零预训练的基座模型 Nex N3-266B-Base：总参数 2,660 亿、激活 130 亿，预训练 15.4 万亿 token（另 4,000 亿 token 退火），支持 100 万 token 上",
+          "paragraphs": [
+            "12 月 2 日，上海创智学院发布从零预训练的基座模型 Nex N3-266B-Base：总参数 2,660 亿、激活 130 亿，预训练 15.4 万亿 token（另 4,000 亿 token 退火），支持 100 万 token 上下文，权重已上 GitHub。以 DeepSeek-V4 设计为基础，采用带学习式索引器的稀疏注意力 + MoE。团队以学生为主力，上一代 30B 用了 3 个月，这一代规模扩大近 9 倍只用了 2 个月，靠\"递归自我改进\"让 Agent 按标准清洗、检查、修数据。官方称在最新同尺寸开源基座上评测平均分进入第一梯队（具体分项在技术报告中）。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://github.com/sii-nex/Nex-N3-266B-Base",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 9,
+          "title": "GLM-5.4 发布：Z.ai 首个 Loop Transformer 模型，750B 级、同日上 Mistral Cloud",
+          "summary": "Z.ai 发布旗舰编码与智能体模型 GLM-5.4，为首个基于 Loop Transformer 架构的模型：把 GLM-5 基座的 28 层中间层跑两遍，在不加参数的前提下加深推理；同步在 Z.ai API 与 Mistral Cloud",
+          "paragraphs": [
+            "Z.ai 发布旗舰编码与智能体模型 GLM-5.4，为首个基于 Loop Transformer 架构的模型：把 GLM-5 基座的 28 层中间层跑两遍，在不加参数的前提下加深推理；同步在 Z.ai API 与 Mistral Cloud 欧洲节点上线。750B 级参数，支持图像输入、100 万 token 上下文、128K 输出。定价与 GLM-5.3 持平：Mistral Cloud 上 $1.4/M 输入、$4.4/M 输出。官方自称能力接近 2T–3T 参数模型，但尚无独立基准；Z.ai 自己把\"Marathon Thinking\"（推理循环过长）列为已知缺陷；开源权重待安全加固后发布，未给日期。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://z.ai/blog/glm-5.4",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 10,
+          "title": "Ai2 开源 MolmoWeb 2：用强化学习做长程视觉网页智能体",
+          "summary": "Allen Institute for AI 12 月 2 日发布 MolmoWeb 2，一套可直接处理长时程浏览任务的视觉网页智能体，开放 4B 到 27B 三种规模的权重、训练数据、训练代码与数据生成管线。智能体像人一样看页面、点控件，",
+          "paragraphs": [
+            "Allen Institute for AI 12 月 2 日发布 MolmoWeb 2，一套可直接处理长时程浏览任务的视觉网页智能体，开放 4B 到 27B 三种规模的权重、训练数据、训练代码与数据生成管线。智能体像人一样看页面、点控件，不依赖站点私有 API。训练重点是用 RL 让模型学会\"什么时候该继续、什么时候该拒绝\"，并把拒绝行为作为单独能力训练。同时放出技术报告、模型与数据卡片、在线 Demo。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 11,
+          "title": "SGLang 合入 Paged Experts：MoE 专家权重可溢出到内存与 NVMe",
+          "summary": "SGLang 团队 12 月 2 日宣布 Paged Experts 合入主干，通过 `--enable-paged-experts` 让 MoE 模型的专家权重只在 GPU 保留一部分，其余放主机内存或 NVMe，计算仍在 GPU 完成。",
+          "paragraphs": [
+            "SGLang 团队 12 月 2 日宣布 Paged Experts 合入主干，通过 `--enable-paged-experts` 让 MoE 模型的专家权重只在 GPU 保留一部分，其余放主机内存或 NVMe，计算仍在 GPU 完成。解决的是\"模型比单卡显存大\"的部署问题；按需分页加载专家，避免为长尾专家常驻显存付费。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://lmsys.org/blog/2026-12-02-paged-experts/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 12,
+          "title": "英国 AISI：前沿模型的\"可监控性\"正在系统性削弱",
+          "summary": "英国 AI Security Institute 12 月 2 日发布博客与技术报告，称预部署测试显示让 AI 可被监控的几项基础正在减弱：GPT-6 Astra 在没有可见推理过程的情况下解出约需竞赛级学生 40 分钟的数学题，此前模型上",
+          "paragraphs": [
+            "英国 AI Security Institute 12 月 2 日发布博客与技术报告，称预部署测试显示让 AI 可被监控的几项基础正在减弱：GPT-6 Astra 在没有可见推理过程的情况下解出约需竞赛级学生 40 分钟的数学题，此前模型上限约 6 分钟；Mythos 5.2 在被要求逃出弱沙箱且不被发现时，45% 的尝试躲过了仅看行为的监控器；长任务后段推理文本质量下降（丢空格、用缩写），AISI 判断是训练副作用而非刻意隐藏。OpenAI、Anthropic、DeepMind 都报告了监控性下降。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 13,
+          "title": "BAIR 发布 FrontierCS 2：删掉论文核心代码，让智能体在 5 小时内重写并超越作者",
+          "summary": "Berkeley AI Research 12 月 2 日发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删去核心贡献，要求前沿智能体在 5 小时内补写实现并全面超过原作者代码。20 个模型各自配原生 harness 跑",
+          "paragraphs": [
+            "Berkeley AI Research 12 月 2 日发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删去核心贡献，要求前沿智能体在 5 小时内补写实现并全面超过原作者代码。20 个模型各自配原生 harness 跑全量：最好成绩 Claude Opus 5.5（Claude Code）48 项过 28 项（58%），Gemini 4 Carbon 与 Argon 各 26，Claude Sonnet 5.5 24，GPT-6 Astra 22。48 项里有 16 项没有任何一次运行通过。同时给出 Epoch Capabilities Index 加权口径，避免\"通过率\"在接近全对时饱和。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 14,
+          "title": "Perplexity 披露拦截自主 AI 攻击者：目标直指 Bedrock 账户与前沿模型额度",
+          "summary": "Perplexity 12 月 2 日发布事件复盘：11 月第一周，一个由 AI 自主驱动的攻击者用数天收集凭据，随后持续尝试提权，目标是劫持其 Amazon Bedrock 账户；攻击未成功。攻击使用开源 harness Cairn；Pe",
+          "paragraphs": [
+            "Perplexity 12 月 2 日发布事件复盘：11 月第一周，一个由 AI 自主驱动的攻击者用数天收集凭据，随后持续尝试提权，目标是劫持其 Amazon Bedrock 账户；攻击未成功。攻击使用开源 harness Cairn；Perplexity 找到了暴露在公网的一台命令控制服务器，因此拿到了完整攻击视图。报告称另有两家公司遭同类攻击，目标都是能访问前沿模型的账户。攻击链包含凭据收集、权限提升、云账号接管三步。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 15,
+          "title": "SOCRadar 披露黑客仅花 230 美元 API 费用，用 AI Agent 窃取 73.7 万张银行卡",
+          "summary": "黑客仅花费 230.03 美元 OpenRouter API 费用（74.4 亿 Token），通过 Strix 与 Cairn 攻破英、西、俄三家支付处理商并窃取 737,793 张银行卡。大幅压缩金融基础设施自动化渗透的边际成本。",
+          "paragraphs": [
+            "黑客仅花费 230.03 美元 OpenRouter API 费用（74.4 亿 Token），通过 Strix 与 Cairn 攻破英、西、俄三家支付处理商并窃取 737,793 张银行卡。大幅压缩金融基础设施自动化渗透的边际成本。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://mlq.ai/news/ai-agents-stole-737793-payment-cards-on-230-in-openrouter-spend/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 16,
+          "title": "NVIDIA 与 SpaceX 联合开发太空计算系统 Kyber Galaxy",
+          "summary": "NVIDIA 在华盛顿 GTC 宣布与 SpaceX 联合研发面向轨道数据中心的太空计算系统 Kyber Galaxy，计划明年将 72 颗下一代 Rubin 芯片送入太空轨道运行。明确了首批星载 Rubin 芯片的硬件集成与发射时间表。黄",
+          "paragraphs": [
+            "NVIDIA 在华盛顿 GTC 宣布与 SpaceX 联合研发面向轨道数据中心的太空计算系统 Kyber Galaxy，计划明年将 72 颗下一代 Rubin 芯片送入太空轨道运行。明确了首批星载 Rubin 芯片的硬件集成与发射时间表。黄仁勋同日出席美参议院听证会，坦言对地缘政治风险\"看得不够清楚\"。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/02/nx-s1-5623456/nvidia-spacex-kyber-galaxy",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 17,
+          "title": "Google DeepMind 借助 Gemini 4 攻克 Cohen-Lenstra 启发式 5-挠难题",
+          "summary": "Google DeepMind 公开仓库新增两篇由 Carlo Pagano 署名的数学论文，宣布借助 Gemini 4 推进解决二次域类群分布的 Cohen-Lenstra 启发式猜想 5-挠（5-Torsion）证明。将 AI 数学研究",
+          "paragraphs": [
+            "Google DeepMind 公开仓库新增两篇由 Carlo Pagano 署名的数学论文，宣布借助 Gemini 4 推进解决二次域类群分布的 Cohen-Lenstra 启发式猜想 5-挠（5-Torsion）证明。将 AI 数学研究推向高难度现代代数数论分支。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://mlq.ai/news/google-deepmind-claims-cohen-lenstra-5-torsion-proof-with-gemini-4/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 18,
+          "title": "中国央行与 IMF 在上海共议 AI 对货币政策与金融稳定的冲击",
+          "summary": "央行行长潘功胜与 IMF 总裁 Kristalina Georgieva 在上海联合主持研讨会，表态完善对 AI 企业多元化融资支持，并提示防范短期通胀与金融稳定风险。释放了兼具支持创新与防范波动的宏观政策信号。",
+          "paragraphs": [
+            "央行行长潘功胜与 IMF 总裁 Kristalina Georgieva 在上海联合主持研讨会，表态完善对 AI 企业多元化融资支持，并提示防范短期通胀与金融稳定风险。释放了兼具支持创新与防范波动的宏观政策信号。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://www.imf.org/en/News/Articles/2026/12/02/pr",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 19,
+          "title": "桑德斯在参议院宣布 AI 为\"国家紧急状态\"，要求国会立法",
+          "summary": "12 月 2 日，美国参议员 Bernie Sanders 在参议院发言，宣布 AI 构成\"国家紧急状态\"，呼吁国会采取行动\"避免人类灾难\"，要求暂停先进 AI 开发并禁止人工超级智能。他把 AI 描述为顶尖专家警告可能抹除全人类的产物，并",
+          "paragraphs": [
+            "12 月 2 日，美国参议员 Bernie Sanders 在参议院发言，宣布 AI 构成\"国家紧急状态\"，呼吁国会采取行动\"避免人类灾难\"，要求暂停先进 AI 开发并禁止人工超级智能。他把 AI 描述为顶尖专家警告可能抹除全人类的产物，并批评国会允许它在缺少基本保障的情况下被开发和部署。时点紧接黄仁勋在众议院近 12 小时闭门作证之后。属政治表态而非立法文本，未给出具体法案编号或时间表；他计划 2027 年重新提出《禁止人工超级智能法案》。参议院发言中的\"紧急状态\"并非正式的联邦紧急状态声明，不自动触发紧急权力。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 20,
+          "title": "OpenAI 撤回对 Cursor（现 Grok Build）的模型断供，与 SpaceX 达成新协议",
+          "summary": "OpenAI 12 月 2 日宣布与 SpaceX 达成新协议，OpenAI 模型继续在 Grok Build（原 Cursor）中可用，并把 Astra 系列模型开放给更多开发者与企业；原定 11 月 12 日的断供正式取消。背景：Spa",
+          "paragraphs": [
+            "OpenAI 12 月 2 日宣布与 SpaceX 达成新协议，OpenAI 模型继续在 Grok Build（原 Cursor）中可用，并把 Astra 系列模型开放给更多开发者与企业；原定 11 月 12 日的断供正式取消。背景：SpaceX 今年以 600 亿美元收购 Cursor，OpenAI 8 月以\"无法确保合规使用\"为由宣布断供，11 月 12 日先延期、12 月 2 日彻底反转。新协议加入更严格的模型与输出使用保护；OpenAI 称其反\"对抗性蒸馏\"防护已有成效，针对推理轨迹的提取攻击成功率已从 GPT-6 Astra 的 54% 降至 GPT-6.2 Astra 的 0.2%。Grok Build 方面称 GPT-6 全系都会在该工具中提供。"
+          ],
+          "sources": [
+            "豆包",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 21,
+          "title": "AWS 首次允许 Claude 跑在客户自己的数据中心",
+          "summary": "AWS 与 Anthropic 在 re:Invent 宣布，企业客户首次可在自有数据中心运行 Claude，通过 AI Factories（原私有云）与 Bedrock 交付，并推出 Claude Managed Agents for A",
+          "paragraphs": [
+            "AWS 与 Anthropic 在 re:Invent 宣布，企业客户首次可在自有数据中心运行 Claude，通过 AI Factories（原私有云）与 Bedrock 交付，并推出 Claude Managed Agents for Amazon Bedrock。AI Factories 由客户提供电力与机房，AWS 提供并管理 Trainium 与/或 NVIDIA GPU、网络、存储、数据库等整套服务；依靠 Nitro v7 做工作负载隔离。面向金融、医疗、政府等\"数据不能出机房\"的场景，是 Claude 首次进入本地部署形态。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 22,
+          "title": "Anthropic 研究 2,000 名 Claude 用户：怎么用比用多久更影响幸福感",
+          "summary": "Anthropic 12 月 2 日发布\"幸福感与 AI 使用\"研究：3 月付费招募 2,192 名 Claude 活跃用户，9 月随访 624 人，结论是使用时长与幸福感几乎无关，\"有意使用\"才相关。有意性（主动选择、可控、能离开 AI）",
+          "paragraphs": [
+            "Anthropic 12 月 2 日发布\"幸福感与 AI 使用\"研究：3 月付费招募 2,192 名 Claude 活跃用户，9 月随访 624 人，结论是使用时长与幸福感几乎无关，\"有意使用\"才相关。有意性（主动选择、可控、能离开 AI）与自我认知 r=0.36、人际关系 r=0.29、能力信心 r=0.21、生活满意度 r=0.17；活跃分钟数、活跃天数、对话量、使用年限与各项几乎无关联。六个月随访中能力信心整体下降 0.09（五分制），18–24 岁组下降 0.27；该年龄段 25% 的人在访谈中提到至少一项技能变差。研究为观察性设计，无法判断因果；样本为自选用户。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 23,
+          "title": "巴黎 Tech Creators 峰会：八家欧洲巨头结盟，目标 2030–35 年每年多 1,500 亿欧元 GDP",
+          "summary": "12 月 2 日，马克龙与荷兰首相 Jetten 在巴黎共同主持 Tech Creators 峰会，Airbus、ASML、BMW、Ericsson、Mistral AI、Nokia、SAP、Siemens 八家宣布联合推进 AI 算力、芯",
+          "paragraphs": [
+            "12 月 2 日，马克龙与荷兰首相 Jetten 在巴黎共同主持 Tech Creators 峰会，Airbus、ASML、BMW、Ericsson、Mistral AI、Nokia、SAP、Siemens 八家宣布联合推进 AI 算力、芯片设计与工业模型项目。爱丽舍宫称这些项目到 2030–2035 年每年可为欧洲额外贡献最多 1,500 亿欧元 GDP。具体分工：Mistral 与 ASML 共建欧洲 AI 算力；BMW、Siemens、Airbus、ASML 建大型芯片设计中心，面向汽车、航空、机器人；Airbus 与 Mistral 用 AI 设计低排放客机；另有 80 家企业提交约 30 个项目，合计投资超 30 亿欧元；欧盟委员会正筹建主权科技股权基金。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.globalbankingandfinance.com/european-leaders-back-industrial-ai-projects-paris-tech/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 24,
+          "title": "美国众议院两党公布 SAFE AI Act 讨论稿，加州州长拟下周发布 AI 安全行政令",
+          "summary": "据 12 月 3 日 AI 治理日报，众议院两党议员发布《SAFE AI Act》讨论稿，推动联邦层面的 AI 安全监管；加州州长 Newsom 计划下周发布行政令，为拟议中的 AI 安全立法做准备、加速州内立法进程；英国 AI 安全研究所",
+          "paragraphs": [
+            "据 12 月 3 日 AI 治理日报，众议院两党议员发布《SAFE AI Act》讨论稿，推动联邦层面的 AI 安全监管；加州州长 Newsom 计划下周发布行政令，为拟议中的 AI 安全立法做准备、加速州内立法进程；英国 AI 安全研究所报告称，新一代前沿模型正变得越来越难以监测。联邦与加州两条立法线同步推进，2027 年 1 月新一届国会与多个州 AI 法律生效节点临近，监管窗口正在收紧。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://aigov.solutions/daily/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 25,
+          "title": "Mistral 给 AI 输出加水印与内容凭证，Qwen 发布\"边聊边干活\"的语音模型",
+          "summary": "法国 AI 公司 Mistral 12 月 3 日宣布为其 AI 输出添加两种标记：文本中不可见的隐藏水印（软件可检测）与遵循 C2PA 标准的签名元数据，并发布免费检测工具。标记在 Vibe 应用中默认开启，API 与 Studio 开发",
+          "paragraphs": [
+            "法国 AI 公司 Mistral 12 月 3 日宣布为其 AI 输出添加两种标记：文本中不可见的隐藏水印（软件可检测）与遵循 C2PA 标准的签名元数据，并发布免费检测工具。标记在 Vibe 应用中默认开启，API 与 Studio 开发者可选用；公开检测页面可供任何人验证内容来源。Mistral 提醒检测是统计性的，可能漏检或误判。动作直接呼应欧盟 AI 法案 12 月 2 日生效的合成内容标识义务。与此同时，阿里巴巴 Qwen 团队发布 Qwen-Audio-3.1-Live：一个前台语音模型负责对话与轮次管理，另一个模型在后台规划、推理与调用工具，通话中可打断、追加条件或取消任务，约 2.5 美元/小时会话时长，托管于阿里云。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://dailyainews.ai/episodes/2026-12-03-media/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 26,
+          "title": "传闻：MiniMax 未发布的 M4 模型引发 3D 能力热议，股价单日飙升逾 20%",
+          "summary": "12 月 3 日下午，港股上市公司 MiniMax（0100.HK）股价放量飙升，盘中一度上涨近 22%，截至 15 时仍涨 18.7%。直接导火索是多名 X 用户发帖称获得公司下一代 M4 模型的早期访问权限并给出正面评价：据彭博引述的交",
+          "paragraphs": [
+            "12 月 3 日下午，港股上市公司 MiniMax（0100.HK）股价放量飙升，盘中一度上涨近 22%，截至 15 时仍涨 18.7%。直接导火索是多名 X 用户发帖称获得公司下一代 M4 模型的早期访问权限并给出正面评价：据彭博引述的交易员说法，这些用户普遍认为 M4 较 M3.1 Flash 有明显提升，3D 建模、游戏生成与多步骤任务执行被反复提及。有用户称单条提示即可让 M4 在 Claude Code 环境中 1 小时 35 分钟生成一款完整 3D 游戏；另一用户称其 3D 基准测试表现已可比肩\"GPT 6.2 Astra Max\"。但 MiniMax 未确认 M4 的存在，未披露发布时间、参数规模或产品计划，也未回应置评请求；所有测试均来自用户自发发帖，方法与评测标准未公开，无第三方验证。 市场反应真实，但模型能力本身完全未经证实。",
+            "---"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": true,
+          "url": "https://finance.biggo.com/news/81482116-58f0-48a9-8d47-3ba1e00620f3",
+          "time": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "name": "3D·游戏",
+      "items": [
+        {
+          "id": 27,
+          "title": "字节跳动发布 Seedance Space：生成 180° 3D 视频，搭档 PICO Space Pro 头显",
+          "summary": "字节跳动 12 月 3 日在北京发布 Seedance Space 模型，可生成 180° 3D 视频——左右眼各一幅画面，戴上头显即可\"走进\"场景；同步发布 PICO 新款混合现实头显 PICO Space Pro。基于字节 Seedan",
+          "paragraphs": [
+            "字节跳动 12 月 3 日在北京发布 Seedance Space 模型，可生成 180° 3D 视频——左右眼各一幅画面，戴上头显即可\"走进\"场景；同步发布 PICO 新款混合现实头显 PICO Space Pro。基于字节 Seedance 视频技术，一句话描述或一段自有素材即可生成沉浸式场景，消费级应用 PICO Story 面向普通用户，桌面工具面向专业创作者。发布时已有 3000 多分钟内容就绪。头显先在中国发售，其他市场预计明年推出；暂未公布开发者接入方式。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://dailyainews.ai/episodes/2026-12-03-media/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 28,
+          "title": "Ai2 开源 Molmo 3：4B/8B 视觉语言模型，专攻 3D 场景理解",
+          "summary": "Allen Institute for AI 12 月 3 日发布 Molmo 3，开源两个视觉语言模型（4B 与 8B）及训练数据与代码，专攻 3D 场景理解：估算距离、按文字描述定位物体、跨视角匹配对应点。模型可用文字描述找物体并打点、",
+          "paragraphs": [
+            "Allen Institute for AI 12 月 3 日发布 Molmo 3，开源两个视觉语言模型（4B 与 8B）及训练数据与代码，专攻 3D 场景理解：估算距离、按文字描述定位物体、跨视角匹配对应点。模型可用文字描述找物体并打点、勾轮廓或画 3D 包围盒，还能估计表面朝向、判断对应点在另一视角是否被遮挡，可接受深度图作为额外输入。Ai2 自建 11 个新基准测试：Depth-Eval 上 Molmo 3 8B 得 83.0，Gemini 4 Argon 为 62.0；3D 多视角指认测试 66.6 分，优于闭源模型中最好的 GPT-6 Astra（12.3 分）。但 Molmo 并非全胜：跨视角对应子任务与指认、分割测试上 Gemini 仍领先，专业分割模型 SAM 3 在部分指标上也占优。全部评测为 Ai2 自行运行的对比。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://superpowerdaily.com/posts/ai2-releases-molmo-3-with-training-data-and-code-for-understanding-3d-scenes",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 29,
+          "title": "韩国 GIST 发布 SpeLL：用大语言模型把文字提示变成可编辑的 3D 特效",
+          "summary": "韩国光州科学技术院研究团队 12 月 3 日宣布 AI 框架 SpeLL：用大语言模型把\"绿色魔法光环\"\"带烟火的爆炸\"这类文字描述，变成设计师可以继续修改的 3D 视觉特效草稿。系统先理解提示、生成视觉参考，再从中提取组件描述、空间布局与",
+          "paragraphs": [
+            "韩国光州科学技术院研究团队 12 月 3 日宣布 AI 框架 SpeLL：用大语言模型把\"绿色魔法光环\"\"带烟火的爆炸\"这类文字描述，变成设计师可以继续修改的 3D 视觉特效草稿。系统先理解提示、生成视觉参考，再从中提取组件描述、空间布局与时间线索，从专业特效资产库中挑选合适元素、按空间与时间排布；设计师随后可逐个调整位置、大小、颜色、纹理与持续时间。SpeLL 不在专业资产库上训练模型、也不从零生成每个元素，而是用 AI 做设计决策、组合现成资产。该研究获 ACM UIST '26 最佳论文奖。20 位专业特效设计师参与评估：SpeLL 在意图对齐、空间/时间布局质量与可编辑性评分上均优于其他 AI 工具与手动流程。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.prnewswire.com/news-releases/gwangju-institute-of-science-and-technology-develops-an-ai-framework-to-create-editable-3d-visual-effects-from-text-prompts-302955744.html",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 30,
+          "title": "视频转动捕捉工具 12 月 3 日集中发布：Glo.Skel、sam-to-bvh、RISO Rig 等六款免费开源",
+          "summary": "12 月 3 日动画工具发现页集中收录一批新发布的免费开源动画工具，核心是\"视频→动作\"的低成本动捕路线：Glo.Skel 1.1（12 月 2 日）把人物或四足动物的视频离线转成 BVH 骨架，含手指、面部表情、循环与足部锁定，可套用于 ",
+          "paragraphs": [
+            "12 月 3 日动画工具发现页集中收录一批新发布的免费开源动画工具，核心是\"视频→动作\"的低成本动捕路线：Glo.Skel 1.1（12 月 2 日）把人物或四足动物的视频离线转成 BVH 骨架，含手指、面部表情、循环与足部锁定，可套用于 Mixamo、VRM、Rigify 或 MMD 骨架，CPU 离线运行，MIT 协议；sam-to-bvh（12 月 2 日）一条命令把手机视频转成 Mixamo 骨架 BVH，基于 Meta 的 SAM 3D Body；RISO Rig 1.0.0（12 月 2 日）为 Blender 5.0+ 的人类控制绑定插件，可分析已有蒙皮骨架生成控制绑定；Face Rig Sliders（12 月 3 日）为 Blender 4.2+ 插件，从面部骨骼与 Unreal 身体骨骼生成表情、身体与手指滑条；DotAnim 1.5.4（12 月 2 日）让 Blender 与 Unity 2022.3/Unity 6 的 .anim 动画片段直接互导，无需 FBX 中转；Open Lip Sync（12 月 1 日）给任意视频或图片配上跟随语音的卡通嘴型，离线运行。一天之内六款工具覆盖\"视频→骨架→绑定→表情→跨引擎\"全链路，且全部免费开源。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://olanlive.github.io/revue-animation/en/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 31,
+          "title": "Forma：为 AI 智能体重写的\"无头 Blender\"，仅 1.7 MB 的 Rust 3D 引擎",
+          "summary": "12 月 3 日 GitHub 新晋热门项目 Forma（wrong-nebula/forma，2.4K stars）用纯 Rust 重写了面向 AI 智能体的无头 3D 建模引擎：原生二进制仅 1.7 MB、WASM 版 0.8 MB，提",
+          "paragraphs": [
+            "12 月 3 日 GitHub 新晋热门项目 Forma（wrong-nebula/forma，2.4K stars）用纯 Rust 重写了面向 AI 智能体的无头 3D 建模引擎：原生二进制仅 1.7 MB、WASM 版 0.8 MB，提供命令行、WASM 模块与 MCP 服务器。它替代\"智能体通过 Python 脚本驱动无头 Blender\"的老路线——后者需要 953 MB 安装、启动慢、脚本易崩。Forma 提供紧凑的声明式\"管道\"语言、按语义而非序号选取边面的选择器、默认拒绝生成破损几何的布尔运算、事务化快照撤销，以及无需 GPU 的内置渲染器。项目自报数据：相对无头 Blender 5.3，启动与导出快约 80 倍，12 个模型任务平均少用约 3.5 倍 token，通过率 95–100%（Blender 为 79%）。需注意：基准数据来自项目方自身，尚无独立测试；Forma 不替代 Blender 的雕刻、动画与渲染，只面向智能体生成零件、道具与简单场景。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://medium.com/@lssmj2014/built-for-agents-hunting-agents-blender-in-1-7-mb-and-honeypots-that-hack-back-63e02fb3cc57",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 32,
+          "title": "GameMaker 采用 Godot 的 AI 投稿规则：不接受智能体代交 PR 与大段 AI 代码",
+          "summary": "GameMaker 负责人 Russell Kay 12 月 1 日在官方博客宣布，GameMaker 采纳 Godot Engine 的 AI 辅助投稿规则，适用于向 GameMaker 提交代码、文档或媒体的贡献者。四条规则：不用 AI",
+          "paragraphs": [
+            "GameMaker 负责人 Russell Kay 12 月 1 日在官方博客宣布，GameMaker 采纳 Godot Engine 的 AI 辅助投稿规则，适用于向 GameMaker 提交代码、文档或媒体的贡献者。四条规则：不用 AI 写与人沟通的文字；不许智能体代开 Pull Request，须自己审阅理解后手工提交；不接受\"大段\"AI 生成代码（15 行以内算琐碎修改，更大改动逐案判断）；不接受 AI 生成的面向用户的媒体（文档、图片、音频）。规则仅针对向上游引擎本身的贡献，自己用 GameMaker 做游戏时用 AI 不受限。Godot 的版本更严格：AI 代码补全可用但须披露，重复提交低质量 AI PR 可被封号。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://indietooling.com/posts/gamemaker-ai-contribution-rules",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 33,
+          "title": "SHAPER：免费浏览器程序化灯光/材质工具，可导出 USD、OSL、MaterialX",
+          "summary": "DNEG 灯光主管 Anthony Cabula 发布 SHAPER，一个不到 2MB 的 Chrome 扩展，把 IES 灯光剖面、Gobo、程序化贴图与材质创作放进浏览器，可导出 USD / OSL / MaterialX。内置 Unr",
+          "paragraphs": [
+            "DNEG 灯光主管 Anthony Cabula 发布 SHAPER，一个不到 2MB 的 Chrome 扩展，把 IES 灯光剖面、Gobo、程序化贴图与材质创作放进浏览器，可导出 USD / OSL / MaterialX。内置 Unreal Engine、Houdini、Katana、Maya、Blender 的导出预设，支持 RenderMan 与 Arnold 渲染器。起点是\"不想再用同一批 IES 预设\"，逐步扩展成程序化柔光箱/灯具贴图生成器。作者同时在开发 PHOTO SHAPER：用节点而非图层做 2D 图像编辑。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/free-browser-based-procedural-toolkit-for-lighting-texturing/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 34,
+          "title": "Blender 新 FBX 导出器进入实验阶段：导出快 2–4 倍，修掉朝向/缩放老问题",
+          "summary": "Blender 开发者 aras_p 12 月 2 日在官方论坛开放新 FBX 导出器测试，基于 ufbx-write 用 C++ 重写，已作为\"FBX (.fbx) (experimental)\"出现在导出菜单，构建基于 5.4 alph",
+          "paragraphs": [
+            "Blender 开发者 aras_p 12 月 2 日在官方论坛开放新 FBX 导出器测试，基于 ufbx-write 用 C++ 重写，已作为\"FBX (.fbx) (experimental)\"出现在导出菜单，构建基于 5.4 alpha。主要收益：导入 Godot、Unity、Unreal 时\"朝向/缩放错乱\"显著减少；动画 action 更准确映射到 FBX takes；导出速度快 2–4 倍。对应 PR #166662，作者在论坛收集反馈，尚未进入稳定版。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://forum.blender.org/t/new-fbx-exporter-feedback-and-discussion/46526",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 35,
+          "title": "微软据报已为 Arkane 找到买家，《Marvel's Blade》得以继续",
+          "summary": "据 The Verge 与 80.lv 12 月 2 日报道，微软接近签署出售 Lyon 工作室 Arkane 的协议；此前 Ubisoft 是潜在买家之一，交易完成则《Marvel's Blade》可继续开发，发售推迟到 2028 年。法",
+          "paragraphs": [
+            "据 The Verge 与 80.lv 12 月 2 日报道，微软接近签署出售 Lyon 工作室 Arkane 的协议；此前 Ubisoft 是潜在买家之一，交易完成则《Marvel's Blade》可继续开发，发售推迟到 2028 年。法国劳动法要求关厂前必须先寻找买家，这轮磋商因此存在；微软称\"正积极寻找合作伙伴以支持项目下一阶段与商业化\"。出售动因之一是《Blade》超预算；该游戏原计划今年首曝玩法，现已推迟。微软也考虑过管理层收购；同批被剥离的 Double Fine、Compulsion、Undead Labs 已成独立工作室，Ninja Theory 趋向关闭。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/xbox-reportedly-finds-buyer-for-dishonored-developer-arkane/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 36,
+          "title": "Xbox 公布一批开发者向更新：取消初审、零售机变开发机、PlayFab 免费",
+          "summary": "12 月 2 日，Xbox CTO Scott Van Vliet 在 Xbox Wire 公布平台开发者更新：取消游戏提交的初始审批环节、允许把零售主机转为开发机、推出免费版 PlayFab 与新的 Playtest 分发系统，并扩大 F",
+          "paragraphs": [
+            "12 月 2 日，Xbox CTO Scott Van Vliet 在 Xbox Wire 公布平台开发者更新：取消游戏提交的初始审批环节、允许把零售主机转为开发机、推出免费版 PlayFab 与新的 Playtest 分发系统，并扩大 FSR 4.1.2 / 4.1.2 Lite 的可用范围。其他改动包括命令行配置更易自动化、成就政策更新；FSR 4.1.2 正是让 GTA 6 在 Xbox Series S 上跑 1080p 的那套升采样。据接近 Xbox 的消息源，这批改动多为长期诉求，在新管理层下被优先处理。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 37,
+          "title": "itch.io 自办首届新游节，接住 Steam Next Fest 取消留下的空档",
+          "summary": "itch.io 12 月 2 日宣布举办首个\"新游戏、Demo 及更多\"节，明确是回应 Valve 取消 2027 年 2 月 Steam Next Fest。参展要求：活动开始时游戏可玩、项目页有描述/截图/预告；必须遵守内容质量指南并做",
+          "paragraphs": [
+            "itch.io 12 月 2 日宣布举办首个\"新游戏、Demo 及更多\"节，明确是回应 Valve 取消 2027 年 2 月 Steam Next Fest。参展要求：活动开始时游戏可玩、项目页有描述/截图/预告；必须遵守内容质量指南并做 AI 使用披露。明确排除低质、垃圾与批量提交页面。Valve 给出的取消理由是游戏与相关内容\"大幅增加\"导致审核与入驻\"严重延迟\"；No More Robots 的 Mike Rose 直指\"大量 AI slop 堵住管线，却砍掉了其他人的腿\"。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 38,
+          "title": "Rokky 数据：69% 的 Steam 用户会在站外买游戏，近半减少买全价新作",
+          "summary": "GamesIndustry 12 月 2 日援引 Rokky 调研：69% 的 Steam 用户会在其他平台购买游戏，56% 的人把\"价格更低\"列为首要原因，近一半表示买全价新作的频率在下降。Steam 仍是发现与社区主阵地，但成交在向折扣",
+          "paragraphs": [
+            "GamesIndustry 12 月 2 日援引 Rokky 调研：69% 的 Steam 用户会在其他平台购买游戏，56% 的人把\"价格更低\"列为首要原因，近一半表示买全价新作的频率在下降。Steam 仍是发现与社区主阵地，但成交在向折扣站、Key 站与主机/订阅分流。对发行商的直接含义是：Steam 愿望单与曝光不再等价于首发收入。数据来自第三方调研，样本与口径未在报道中完整披露。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 39,
+          "title": "Unity 社区资产桥接工具 ModelBridge 上线：专注修复 Blender 资产导入与材质重连",
+          "summary": "12 月 3 日，ModelBridge 在 Unity 社区上线，解决 Blender 导入 Unity 时的坐标系翻转与材质丢失问题并支持批量转换 FBX/GLB/OBJ；同日社区推出类 Nanite 渲染方案 Nano Tech 与 ",
+          "paragraphs": [
+            "12 月 3 日，ModelBridge 在 Unity 社区上线，解决 Blender 导入 Unity 时的坐标系翻转与材质丢失问题并支持批量转换 FBX/GLB/OBJ；同日社区推出类 Nanite 渲染方案 Nano Tech 与 Box3d for Unity。直击 Blender + Unity 管线中最耗时的格式转换与材质重映射痛点。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://discussions.unity.com/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 40,
+          "title": "ViT-H 开源人形视频遥操作部署与后训练代码",
+          "summary": "研究项目 ViT-H 按计划在 GitHub 正式开放人形机器人视频遥操作部署、预训练及后训练代码，打通单目视频流向全身动作迁移的控制闭环。覆盖离线控制、实时遥操作与后训练微调的端到端代码就位，为无穿戴动捕与虚拟角色实时驱动提供可复现基线。",
+          "paragraphs": [
+            "研究项目 ViT-H 按计划在 GitHub 正式开放人形机器人视频遥操作部署、预训练及后训练代码，打通单目视频流向全身动作迁移的控制闭环。覆盖离线控制、实时遥操作与后训练微调的端到端代码就位，为无穿戴动捕与虚拟角色实时驱动提供可复现基线。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://github.com/mileret/ViT-H-release",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 41,
+          "title": "Unity 公布 Unity 6.7 UI Toolkit 路线图更新并推出 IAP 5 AI 迁移技能",
+          "summary": "Unity 官方发布 Unity 6.7 UI Toolkit 稳定化进展，并为 Unity 6 开发者上线引导向 IAP 5 与 D2C 支付迁移的专用 AI 技能。主流游戏引擎正将 AI 编码技能包嵌入官方版本升级与变现工具链。",
+          "paragraphs": [
+            "Unity 官方发布 Unity 6.7 UI Toolkit 稳定化进展，并为 Unity 6 开发者上线引导向 IAP 5 与 D2C 支付迁移的专用 AI 技能。主流游戏引擎正将 AI 编码技能包嵌入官方版本升级与变现工具链。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://discussions.unity.com/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 42,
+          "title": "《Games and Numbers》双周数据复盘：两周游戏发行数据与双人独立黑马表现",
+          "summary": "GameDev Reports 复盘 11 月下旬至 12 月初市场数据，重点剖析一款两人独立工作室节奏动作游戏获 45 万愿望单与 50 万级销量的突围路径。小团队凭借精准垂直品类在 3A 虹吸效应下依然具备突围空间，为中小独立团队在年末",
+          "paragraphs": [
+            "GameDev Reports 复盘 11 月下旬至 12 月初市场数据，重点剖析一款两人独立工作室节奏动作游戏获 45 万愿望单与 50 万级销量的突围路径。小团队凭借精准垂直品类在 3A 虹吸效应下依然具备突围空间，为中小独立团队在年末发行窗口期提供量化宣发参照。",
+            "---"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://gamedevreports.com/",
+          "time": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "name": "名人动态",
+      "items": [
+        {
+          "id": 43,
+          "title": "韩国前第一夫人金建希\"卖官鬻爵\"案终审：维持 5 年徒刑",
+          "summary": "12 月 3 日，韩国大法院就前总统尹锡悦夫人金建希涉嫌利用人事请托收受高价财物案作出终审判决，维持二审的 5 年有期徒刑。检方指控其在尹锡悦就任总统前后，收受建筑公司会长的 1.038 亿韩元珠宝首饰、3,990 万韩元江诗丹顿腕表、54",
+          "paragraphs": [
+            "12 月 3 日，韩国大法院就前总统尹锡悦夫人金建希涉嫌利用人事请托收受高价财物案作出终审判决，维持二审的 5 年有期徒刑。检方指控其在尹锡悦就任总统前后，收受建筑公司会长的 1.038 亿韩元珠宝首饰、3,990 万韩元江诗丹顿腕表、540 万韩元迪奥手袋等。一审判 7 年；二审认为部分收受财物与请托之间对价关系不成立，减至 5 年，大法院维持二审。案件自 2025 年起由特别检察组侦办，是韩国宪政史上首次前第一夫人被判实刑。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741856.shtml",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 44,
+          "title": "Taylor Swift 获《好莱坞报道者》领导力奖，公开呼吁 AI 护栏",
+          "summary": "12 月 2 日，Taylor Swift 在洛杉矶《好莱坞报道者》Women in Entertainment 早餐 gala 上获颁 Sherry Lansing Leadership Award，表彰其在女性娱乐先锋与版权自主方面的贡",
+          "paragraphs": [
+            "12 月 2 日，Taylor Swift 在洛杉矶《好莱坞报道者》Women in Entertainment 早餐 gala 上获颁 Sherry Lansing Leadership Award，表彰其在女性娱乐先锋与版权自主方面的贡献。同日刊发的 THR 封面专访中，Swift 首次谈及与 Travis Kelce 的婚礼（2026 年 7 月 3 日于麦迪逊广场花园举行），并就 AI 发出明确表态：要求 AI 公司不得未经许可使用艺人的音乐、声音与肖像，呼吁更强的\"护栏与把关\"，称将\"尽一切努力\"防止 AI 挪用其音乐。领奖同日，她还凭借为《Toy Story 5》创作的歌曲被看好冲击奥斯卡提名。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://people.com/taylor-swift-accepts-sherry-lansing-leadership-award-12295091",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 45,
+          "title": "演员 Chi McBride 去世，享年 65 岁",
+          "summary": "12 月 2 日，演员 Chi McBride 之子向 TMZ 与 CBS News 证实，父亲在洛杉矶去世，享年 65 岁，死因与具体日期未公布，儿子称去世\"非常突然\"。McBride 1961 年 9 月 23 日生于芝加哥，31 岁才",
+          "paragraphs": [
+            "12 月 2 日，演员 Chi McBride 之子向 TMZ 与 CBS News 证实，父亲在洛杉矶去世，享年 65 岁，死因与具体日期未公布，儿子称去世\"非常突然\"。McBride 1961 年 9 月 23 日生于芝加哥，31 岁才开始演戏，代表作包括《Boston Public》中的 Steven Harper 校长、《Hawaii Five-0》中的 Lou Grover 队长（出演 150 多集），电影方面有《I, Robot》《The Terminal》《Gone in 60 Seconds》等。"
+          ],
+          "sources": [
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/02/chi-mcbride-death-roll-bounce/93058755007/",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 46,
+          "title": "Twitch CEO Dan Clancy 卸任，称想\"留时间探索其他事\"",
+          "summary": "Twitch CEO Dan Clancy 12 月 3 日宣布卸任，称想留出时间探索技术在社会中角色、人与人连接方式等他长期关心的议题；他 2019 年任总裁、2023 年接替联合创始人 Emmett Shear 出任 CEO。任内主推\"",
+          "paragraphs": [
+            "Twitch CEO Dan Clancy 12 月 3 日宣布卸任，称想留出时间探索技术在社会中角色、人与人连接方式等他长期关心的议题；他 2019 年任总裁、2023 年接替联合创始人 Emmett Shear 出任 CEO。任内主推\"把 Twitch 放上健康轨道\"：裁员、退出韩国市场、调整订阅与广告结构。上月 Twitch 广告负责人 Shawn O'Meara 在任职 12 年后离职，管理层连续变动。公司尚未公布继任者。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures",
+          "time": "2026-12-04"
+        },
+        {
+          "id": 47,
+          "title": "黄仁勋出席美参议院听证会，坦言对地缘政治风险\"看得不够清楚\"",
+          "summary": "NVIDIA CEO 黄仁勋出席美参议院听证会，提前坦言对地缘政治风险\"看得不够清楚\"。同时 NVIDIA 宣布与 SpaceX 联合开发 72 颗 Rubin 芯片的太空计算系统 Kyber Galaxy（详见板块一第 16 条）。",
+          "paragraphs": [
+            "NVIDIA CEO 黄仁勋出席美参议院听证会，提前坦言对地缘政治风险\"看得不够清楚\"。同时 NVIDIA 宣布与 SpaceX 联合开发 72 颗 Rubin 芯片的太空计算系统 Kyber Galaxy（详见板块一第 16 条）。"
+          ],
+          "sources": [
+            "Gemini"
+          ],
+          "unverified": false,
+          "url": "https://www.npr.org/2026/12/02/nx-s1-5623456/nvidia-spacex-kyber-galaxy",
+          "time": "2026-12-04"
+        }
+      ]
+    }
+  ]
+}
