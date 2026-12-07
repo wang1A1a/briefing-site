@@ -1,0 +1,29 @@
+{
+  "name": "每日简报",
+  "short_name": "简报",
+  "description": "每日 AI、3D 与名人简报",
+  "start_url": "https://lily-relay.top/",
+  "scope": "https://lily-relay.top/",
+  "display": "standalone",
+  "background_color": "#081F38",
+  "theme_color": "#0B2540",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
