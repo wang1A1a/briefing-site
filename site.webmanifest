@@ -5,8 +5,8 @@
   "start_url": "https://lily-relay.top/",
   "scope": "https://lily-relay.top/",
   "display": "standalone",
-  "background_color": "#081F38",
-  "theme_color": "#0B2540",
+  "background_color": "#FFFFFF",
+  "theme_color": "#EDEDED",
   "icons": [
     {
       "src": "/icon-192.png",
