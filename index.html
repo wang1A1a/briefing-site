@@ -1191,11 +1191,17 @@
 
     // 4. 加载日期索引与简报数据
     function getTodayLocalStr() {
-      const now = new Date();
-      const y = now.getFullYear();
-      const m = String(now.getMonth() + 1).padStart(2, "0");
-      const d = String(now.getDate()).padStart(2, "0");
-      return `${y}-${m}-${d}`;
+      // 简报按北京时间生成、按北京时间日期命名，所以“今天”也要按北京时间算。
+      // 否则用洛杉矶时间的手机打开，会把北京时间今天的期数当成“明天”，
+      // 误报“今日简报尚未更新”。
+      const parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Shanghai",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).formatToParts(new Date());
+      const get = (t) => parts.find((p) => p.type === t).value;
+      return `${get("year")}-${get("month")}-${get("day")}`;
     }
 
     async function initApp() {
