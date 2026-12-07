@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-08",
+  "sections": [
+    {
+      "name": "AI 综合",
+      "items": [
+        {
+          "id": 1,
+          "title": "美国情报机构拟限制可危及加密的 AI 密码研究",
+          "summary": "据 Reuters 与 Axios 报道，NSA 正在考虑对 AI 辅助的密码学研究施加限制，手段包括对 AI 行业员工进行安全审查、对重大研究结论做提前审核。美国政府与 OpenAI、Anthropic、Google 自今年夏天起已就此事",
+          "paragraphs": [
+            "据 Reuters 与 Axios 报道，NSA 正在考虑对 AI 辅助的密码学研究施加限制，手段包括对 AI 行业员工进行安全审查、对重大研究结论做提前审核。美国政府与 OpenAI、Anthropic、Google 自今年夏天起已就此事进行多轮闭门磋商。三家实验室向 NSA 与 AI 标准与创新中心（CAISI）报告：数学方法进展快于预期，虽尚未真正破解加密，但\"算力足够时可能做到\"。政府曾要求实验室暂停相关工作，但是否全部照做并不清楚；NSA 随后提前发布公开警告并给出后量子迁移建议。",
+            "拟议措施属于\"研究前置管控\"，而非事后追责，触及科研自由与出口管制的边界。这是 12 月 6 日简报\"OpenAI/Anthropic 联合披露加密弱点\"之后第一次出现具体的监管工具箱，说明事件正从技术披露转入政策约束阶段。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 2,
+          "title": "美国超级智能工作组与六大企业会议，要求年底前落实模型安全监督",
+          "summary": "据新华财经 12 月 7 日报道，美国超级智能工作组与签署白宫《超级智能协议》的 SpaceX、谷歌、Meta、英伟达、OpenAI 和 Anthropic 代表举行会议，要求年底前落实模型安全监督机制。签署企业承诺落实四项安全措施，包括建",
+          "paragraphs": [
+            "据新华财经 12 月 7 日报道，美国超级智能工作组与签署白宫《超级智能协议》的 SpaceX、谷歌、Meta、英伟达、OpenAI 和 Anthropic 代表举行会议，要求年底前落实模型安全监督机制。签署企业承诺落实四项安全措施，包括建立模型安全技术内控机制、聘请外部审计机构评估内控等。同日特朗普公开表态，称\"必须小心，不能让超级智能'太'超级\"。",
+            "这是白宫层面把 AI 安全承诺从\"签署\"推进到\"限期执行＋外部审计\"的实质性一步，值得关注年底落地情况。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.cnfin.com/yw-lb/detail/20261207/4505288_1.html",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 3,
+          "title": "OpenAI 首席科学家提出给前沿模型设\"停止点\"",
+          "summary": "MIT Technology Review 对 OpenAI 首席科学家 Jakub Pachocki 的专访中，他提出用模型内部的 perplexity（困惑度）作为衡量 AI 进展的统一标尺，并主张各实验室据此建立可核查的\"停止点\"，在",
+          "paragraphs": [
+            "MIT Technology Review 对 OpenAI 首席科学家 Jakub Pachocki 的专访中，他提出用模型内部的 perplexity（困惑度）作为衡量 AI 进展的统一标尺，并主张各实验室据此建立可核查的\"停止点\"，在接近失控前协同减速。Pachocki 称最担心的情景是\"进入 AI 军备竞赛\"，出现人类无法控制、总体强于人的系统。他认为 perplexity 比公开 benchmark 更能反映真实能力进展，也更难被\"刷榜\"，并提出跨公司、跨国的进度比对与承诺执行机制，但未给出具体阈值或核查流程。",
+            "这是 OpenAI 高层少见的、对\"主动减速\"给出可操作度量口径的表态，比泛泛的安全倡议更接近可谈判的方案。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 4,
+          "title": "Amodei 称投资人曾以\"黑手党式威胁\"施压 Anthropic 反对 SB 1047",
+          "summary": "Anthropic CEO Dario Amodei 在 X 上发文称，2024 年曾有投资人以\"黑手党式\"手段威胁公司，要求其彻底反对加州 SB 1047。他同时批评部分 AI 安全倡导者把法案推向过严版本，反而促成了长期的反监管联盟。S",
+          "paragraphs": [
+            "Anthropic CEO Dario Amodei 在 X 上发文称，2024 年曾有投资人以\"黑手党式\"手段威胁公司，要求其彻底反对加州 SB 1047。他同时批评部分 AI 安全倡导者把法案推向过严版本，反而促成了长期的反监管联盟。SB 1047 要求训练成本超 1 亿美元的模型做风险评估、红队测试、紧急关停与年度审计，2024 年被州长 Newsom 否决。Amodei 称 Anthropic 认同法案多数目标，但因大厂反对原稿而寻求妥协。",
+            "这是 AI 公司 CEO 首次具体披露立法过程中的投资方胁迫，给\"AI 监管被资本俘获\"的争论提供了可核查的第一手说法。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 5,
+          "title": "OpenAI 请求驳回 Tumbler Ridge 枪击案诉讼",
+          "summary": "OpenAI 周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案相关诉讼，主张公司对用户行为不负法律责任，也不承担心理治疗师式的\"警告义务\"。此前法官 Jacqueline Corley 裁定，案卷中枪手与 ChatGPT 的对",
+          "paragraphs": [
+            "OpenAI 周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案相关诉讼，主张公司对用户行为不负法律责任，也不承担心理治疗师式的\"警告义务\"。此前法官 Jacqueline Corley 裁定，案卷中枪手与 ChatGPT 的对话记录可公开，仅对战术细节和在世人员信息做有限删改。2026 年 2 月 10 日，Jesse Van Rootselaar 枪杀 8 人、伤数十人后自杀；受害者及家属起诉 OpenAI 过失与\"协助教唆\"。OpenAI 辩称，不能因为模型生成过内容就被等同于\"已知具体威胁对象的治疗师\"。",
+            "法院允许公开聊天记录，意味着行业首次面临大范围\"模型对话可作为证据\"的先例；判决将直接划定聊天机器人厂商的注意义务边界，影响的不只是 OpenAI，而是所有面向消费者的对话式 AI 产品。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 6,
+          "title": "Mistral 首个物理 AI 模型 Crashtral 官方确认：40,000 次碰撞仿真训出 1.5B 模型",
+          "summary": "本条为 12 月 5 日简报\"Mistral 发布碰撞仿真模型 Crashtral 预览（未证实）\"的后续进展：Mistral 官方博客现已发布完整技术说明，确认 Crashtral 为其首个物理基础模型、Forged 家族新成员。模型基于",
+          "paragraphs": [
+            "本条为 12 月 5 日简报\"Mistral 发布碰撞仿真模型 Crashtral 预览（未证实）\"的后续进展：Mistral 官方博客现已发布完整技术说明，确认 Crashtral 为其首个物理基础模型、Forged 家族新成员。模型基于 40,000 次整车碰撞仿真、覆盖 8 款车型训练，最大 1.5B 参数，采用 Armadillo 多尺度 Transformer 架构，可在数秒内预测整车正面碰撞的变形、应力与塑性应变，精度达毫米级；单一通用模型在位移与塑性应变指标上超过了按车型单独训练的专家模型。开放权重将于 2027 年 1 月登陆 Hugging Face，Stellantis 正在用自有碰撞数据验证模型，塔塔咨询（TCS）也在探索工业落地。",
+            "这是基础模型\"缩放律\"从数字域向物理工程域外溢的标志性落地，且以开放权重切入工业软件，对仿真工具链格局有实质影响。需要注意的是，模型目前只覆盖正面碰撞、且训练车辆多为十年以上的老款燃油车，官方也强调认证仍以传统仿真、实测与工程签核为准。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://mistral.ai/news/mistral-crash-dynamics",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 7,
+          "title": "中国电信 285B 模型 Xing4.1-Preview 正式发布",
+          "summary": "中国电信在生态大会上正式发布星辰大模型 Xing4.1-Preview：总参数 2,850 亿、激活 170 亿，支持百万 token 上下文，主打 Coding 与长程 Agent 任务，训练使用 8,192 张昇腾。SuperCLUE ",
+          "paragraphs": [
+            "中国电信在生态大会上正式发布星辰大模型 Xing4.1-Preview：总参数 2,850 亿、激活 170 亿，支持百万 token 上下文，主打 Coding 与长程 Agent 任务，训练使用 8,192 张昇腾。SuperCLUE 此前评测中，其代码与智能体场景均进入前三；现场演示从零生成 2D 太空射击游戏与 3D 交互式模拟器，覆盖操控、碰撞、计分与波次逻辑。",
+            "这是国产运营商第一次把\"超大参数 + 百万上下文 + Agent 导向\"同时落到正式发布，且全程用国产芯片训练，验证了昇腾路线的工程可行性。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.qbitai.com/2026/12/515753.html",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 8,
+          "title": "英矽智能发布开源基础模型 Precious3GPT",
+          "summary": "英矽智能（Insilico Medicine）12 月 7 日发布开源基础模型 Precious3GPT（P3GPT），将多组学数据、文本信息与知识图谱表征整合为统一的\"数字实验室\"，相关研究成果近期发表于专注衰老生物学及年龄相关疾病的同行",
+          "paragraphs": [
+            "英矽智能（Insilico Medicine）12 月 7 日发布开源基础模型 Precious3GPT（P3GPT），将多组学数据、文本信息与知识图谱表征整合为统一的\"数字实验室\"，相关研究成果近期发表于专注衰老生物学及年龄相关疾病的同行评审期刊 Aging。模型基于百万级数据训练，仅 8900 万参数，在特定任务上准确率接近通用大模型的三倍；合著者来自哈佛医学院、斯坦福大学与华盛顿大学。",
+            "以极小参数量在垂直科研任务上逼近甚至超过通用大模型，为\"小模型＋领域数据\"的开源科研范式提供了可验证样本。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.qq.com/rain/a/20261207A0C4WN00",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 9,
+          "title": "星海图发布新一代具身基础模型 G0.7",
+          "summary": "北京亦庄企业星海图（Galaxea）近日正式发布新一代具身基础模型 G0.7，在长上下文理解、动作生成效率与模型泛化三方面升级，主打\"看一遍就会、60 毫秒生成动作、学 5 小时数据即可上岗\"。上下文窗口扩展至最长 5 分钟历史信息，机器人",
+          "paragraphs": [
+            "北京亦庄企业星海图（Galaxea）近日正式发布新一代具身基础模型 G0.7，在长上下文理解、动作生成效率与模型泛化三方面升级，主打\"看一遍就会、60 毫秒生成动作、学 5 小时数据即可上岗\"。上下文窗口扩展至最长 5 分钟历史信息，机器人可依据留存的人类操作示范视频理解任务规则、无需反复训练；将视频预测放在训练阶段、部署后直接解码输出动作，实现 60 毫秒响应时延；预训练后无需任务后训练即具备\"开箱即用\"能力，长程任务仅需约 5 小时示教数据后训练即可作业。公司坚持 VLA（视觉—语言—动作）＋ WAM（世界模型）双路线；全自主机器人前置仓支持万级 SKU 泛化、成功率 99%；2026 年累计订单千台级，预计 2027 年迈向万台级（创始人兼 CEO 高继扬）。",
+            "把\"长时记忆＋低延迟动作生成＋轻量示教\"打包进同一具身模型，直接指向规模化产线部署的成本门槛。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202612/t20261207_267942.html",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 10,
+          "title": "Cohere 发布 Transcribe 2 与 4.5 亿参数 Nano 版",
+          "summary": "Cohere 推出开源语音转写模型 Transcribe 2，仍是 20 亿参数，但词错率低于上一代，并新增词级时间戳、自动语种识别、逐字/清洗两种输出模式；同时发布 4.5 亿参数的 Nano 版，可在消费级设备本地运行。Cohere 称",
+          "paragraphs": [
+            "Cohere 推出开源语音转写模型 Transcribe 2，仍是 20 亿参数，但词错率低于上一代，并新增词级时间戳、自动语种识别、逐字/清洗两种输出模式；同时发布 4.5 亿参数的 Nano 版，可在消费级设备本地运行。Cohere 称 Transcribe 2 是 Hugging Face OpenASR 榜上排名最高的开源模型，并称其优于闭源的 ElevenLabs Scribe v3；针对背景噪声、远场语音与回声做了专门训练，适合听写、会议记录与语音笔记。",
+            "开源语音模型开始同时覆盖\"高精度服务端\"和\"可离线端侧\"两端，直接压缩闭源转写服务的定价空间。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 11,
+          "title": "蚂蚁链开源纯哈希零知识证明虚拟机 zkDTVM",
+          "summary": "蚂蚁数科旗下蚂蚁链于 12 月 6 日宣布开源自研零知识证明虚拟机 zkDTVM。它基于纯哈希算法构建，不依赖 RSA、椭圆曲线等代数结构，官方称单张显卡即可实现实时证明。纯哈希路线的安全假设更少，量子攻击对哈希的效率提升有限，可通过加长哈",
+          "paragraphs": [
+            "蚂蚁数科旗下蚂蚁链于 12 月 6 日宣布开源自研零知识证明虚拟机 zkDTVM。它基于纯哈希算法构建，不依赖 RSA、椭圆曲线等代数结构，官方称单张显卡即可实现实时证明。纯哈希路线的安全假设更少，量子攻击对哈希的效率提升有限，可通过加长哈希值进一步提高强度；面向区块链记账、数字身份等\"隐私 + 可验证计算\"场景。发布时间紧贴 OpenAI/Anthropic 的加密弱点披露，属于后量子工程化回应。",
+            "在\"AI 加速攻破传统公钥密码\"的背景下，这是少数直接给出可运行开源替代方案的工程实践。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.qbitai.com/2026/12/515845.html",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 12,
+          "title": "工信部批准《人工智能 产品服务 模型管理平台技术要求》等 213 项行业标准",
+          "summary": "据工业和信息化部网站 12 月 7 日消息，工信部批准《人工智能 产品服务 模型管理平台技术要求》等 213 项行业标准，一次性批准 213 项行业标准，AI 模型管理平台技术要求被列入其中，覆盖人工智能产品服务与模型管理的技术规范层面。同",
+          "paragraphs": [
+            "据工业和信息化部网站 12 月 7 日消息，工信部批准《人工智能 产品服务 模型管理平台技术要求》等 213 项行业标准，一次性批准 213 项行业标准，AI 模型管理平台技术要求被列入其中，覆盖人工智能产品服务与模型管理的技术规范层面。同日，市场监管总局批准发布《机动车出厂合格证》强制性国家标准，将自 2027 年 7 月 1 日起实施。",
+            "AI 模型管理从企业自律走向标准化，是监管与合规基础设施落地的一步，对模型服务平台有直接约束意义。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.qq.com/rain/a/20261207A0EYP500",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 13,
+          "title": "腾讯宣布自 12 月 7 日起取消对外部模型额度比例的限制",
+          "summary": "腾讯宣布从 12 月 7 日起取消对外部模型额度比例的限制。此前腾讯通知称，自 2027 年 1 月 1 日起所有员工默认使用 HY4 模型，如需使用外部模型需额外申请外部模型额度；调整后，Token 额度管理导向变为在合理预算基础上由各部",
+          "paragraphs": [
+            "腾讯宣布从 12 月 7 日起取消对外部模型额度比例的限制。此前腾讯通知称，自 2027 年 1 月 1 日起所有员工默认使用 HY4 模型，如需使用外部模型需额外申请外部模型额度；调整后，Token 额度管理导向变为在合理预算基础上由各部门酌情分配，不限制模型使用类别。",
+            "大型科技公司对内放开外部模型使用，侧面反映国产自研模型与外部模型并行配置已进入常态化，影响企业 AI 采购与模型选型格局。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://www.163.com/dy/article/LDI3MFS405509EKV.html",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 14,
+          "title": "Anything 关停 AI 应用生成器，距 1 亿美元估值仅一年",
+          "summary": "旧金山 vibe-coding 创业公司 Anything 宣布关闭其 AI 应用生成器：12 月 11 日停用编辑器，2027 年 1 月 4 日停止托管，用户须在 3 月 4 日前导出项目，否则代码、数据库与素材将被永久删除，官方建议迁",
+          "paragraphs": [
+            "旧金山 vibe-coding 创业公司 Anything 宣布关闭其 AI 应用生成器：12 月 11 日停用编辑器，2027 年 1 月 4 日停止托管，用户须在 3 月 4 日前导出项目，否则代码、数据库与素材将被永久删除，官方建议迁移到 Replit。公司 2025 年以 1 亿美元估值融资 1,100 万美元，投资方含 Bessemer、M13、Uncork、Footwork；上线两周曾称达到 200 万美元年化收入，还花 200 万美元买下 Anything.com 域名。关停说明直接指向 vibe-coding 赛道供给过剩与留存不足。",
+            "这是\"AI 编程工具泡沫\"第一个有明确时间表的退场案例，可作为评估同类产品可持续性的参照。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 15,
+          "title": "传 Apple 拟为 AI Agent 建独立 App Store 分区",
+          "summary": "彭博社 Mark Gurman 称，Apple 可能在 App Store 中为第三方 AI Agent 开辟专门分区，甚至把自带 AI Agent 的应用与 Siri 深度打通；The Verge 转述并评论这仍是\"legacy 式软件思",
+          "paragraphs": [
+            "彭博社 Mark Gurman 称，Apple 可能在 App Store 中为第三方 AI Agent 开辟专门分区，甚至把自带 AI Agent 的应用与 Siri 深度打通；The Verge 转述并评论这仍是\"legacy 式软件思路\"。说法称 Apple 正把 Siri 改造成完整 agentic 聊天机器人，并接入第三方服务。Gurman 认为 Apple 可能只是给现有 App Store 模式加一层 AI 外壳，而非重做分发逻辑；他以 HomeView 的\"iOS/tvOS/CarPlay 混搭\"为例批评其缺乏前瞻性。目前仅有 Bloomberg 一个原始信源，Apple 未回应。",
+            "若属实，AI Agent 将首次获得系统级分发入口，直接改变移动端 Agent 的分发与抽成规则；但现阶段只能作为方向性信号。",
+            "---"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": true,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "time": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "name": "3D·游戏",
+      "items": [
+        {
+          "id": 16,
+          "title": "Aseprite 内嵌 Blender 式 3D 建模插件 Model Maker 3D",
+          "summary": "开发者 Puck 发布 Aseprite Model Maker 3D，把类 Blender 的多边形建模工作流直接搬进像素画工具 Aseprite：具备 Object/Edit 模式、挤出、循环切刀、缩放旋转、UV 布局与自动像素对齐展开",
+          "paragraphs": [
+            "开发者 Puck 发布 Aseprite Model Maker 3D，把类 Blender 的多边形建模工作流直接搬进像素画工具 Aseprite：具备 Object/Edit 模式、挤出、循环切刀、缩放旋转、UV 布局与自动像素对齐展开，可导出 .obj。支持用 Aseprite 自带或自定义笔刷直接给模型上色，项目可保存/载入，界面可换主题；覆盖 Windows、macOS、Linux；作者提示老机器在大窗口近距离缩放时可能不稳定。作者注明用 AI 辅助性能优化，且这部分仍在迭代；当前 40% 折扣。",
+            "像素美术与低多边形建模长期分属两套工具链，这个插件把\"画像素\"和\"建模型\"合并到一个窗口，适合独立开发者快速产出 PS1/复古风资产。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/aseprite-gets-blender-like-3d-editor-with-this-new-tool/",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 17,
+          "title": "Drippy：C4D / Blender / Houdini 的程序化水渍与雨滴插件",
+          "summary": "Cornelius Dämmrich 发布 Drippy，为 Cinema 4D、Blender、Houdini 提供程序化水渍、雨滴、汇流与悬挂滴落效果。它不依赖流体模拟，而是逐帧计算每颗水滴的状态，可直接拖动时间线到任意帧获得正确结果。",
+          "paragraphs": [
+            "Cornelius Dämmrich 发布 Drippy，为 Cinema 4D、Blender、Houdini 提供程序化水渍、雨滴、汇流与悬挂滴落效果。它不依赖流体模拟，而是逐帧计算每颗水滴的状态，可直接拖动时间线到任意帧获得正确结果。水滴是真实几何体，能进入轮廓、折射与任意渲染引擎的反射；非破坏式接入：C4D 放到生成器下，Blender 指定网格为承载面，Houdini 直接连节点；缓存存进场景文件，打包送渲染农场不丢数据，C4D 可单独保存缓存。",
+            "把\"流体模拟级\"的水渍效果压缩成可随项目分发的程序化资产，对广告、产品可视化与写实场景的迭代效率提升明显。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/add-realistic-liquid-effects-to-any-3d-surface-with-this-tool/",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 18,
+          "title": "生数科技开源 Vidu S3：实时 1080p 数字人、视频编辑与代码驱动 3D 游戏",
+          "summary": "生数科技（ShengShu Technology）于 12 月 7 日开源实时视频模型系列 Vidu S3 的权重与代码，登陆 GitHub、Hugging Face 与 ModelScope。模型族包含 Avatar（单张人像生成可对话的",
+          "paragraphs": [
+            "生数科技（ShengShu Technology）于 12 月 7 日开源实时视频模型系列 Vidu S3 的权重与代码，登陆 GitHub、Hugging Face 与 ModelScope。模型族包含 Avatar（单张人像生成可对话的实时数字人）与 Editing（对摄像头画面或视频实时换装、换主体、换背景、加特效），并在技术报告中披露第三个分支 S3-Game——由编码智能体根据文字生成简单 3D 游戏、视频模型再重绘画面风格；技术报告已于 12 月 3 日提交 arXiv。参数规模：Avatar Pro 1328 亿总参／236 亿激活，Avatar Mini 192 亿；Editing Pro 1250 亿总参／158 亿激活，Editing Mini 128 亿；另有 129 亿/65 亿参数的 refiner。官方称可在多张消费级 GPU 上实时输出 1080p（Studio 配置需 8 张 ≥32GB NVIDIA GPU，离线渲染需 4 张），首次下载 70–150GB。",
+            "需要注意许可证限制：社区许可证将欧盟、英国、美国、韩国列为\"排除地区\"，当地商用需单独书面许可；年营收超 100 万美元需报备并取得单独授权，商用产品须标注\"Vidu S3\"、不得去除 AI 水印、输出不得用于训练其他模型。官方基准（生数自测、Gemini 评分）称 Avatar 语音驱动 4.60/5、时序指令跟随 0.77（外部模型 0.20–0.43），尚无第三方实验室验证。",
+            "这是目前可下载权重的最大实时视频模型之一，且首次把\"代码驱动的 3D 游戏生成\"纳入开源模型族，但严苛的地域与商用限制使其更接近\"参考设计\"。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://github.com/shengshu-ai/Vidu-S3",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 19,
+          "title": "AI 视频公司 Higgsfield 拟以约 150 亿美元估值完成新一轮融资",
+          "summary": "据彭博社 12 月 7 日报道（TechFlow 于北京时间 12 月 7 日 20:36 转述），AI 视频初创公司 Higgsfield 正准备完成新一轮融资，估值约 150 亿美元，较四个月前接近翻三倍。公司尚未正式官宣，发言人拒绝置",
+          "paragraphs": [
+            "据彭博社 12 月 7 日报道（TechFlow 于北京时间 12 月 7 日 20:36 转述），AI 视频初创公司 Higgsfield 正准备完成新一轮融资，估值约 150 亿美元，较四个月前接近翻三倍。公司尚未正式官宣，发言人拒绝置评。本轮被定位为 8 月宣布的 4 亿美元 B 轮的追加部分，B 轮累计募资将超过 15 亿美元；原 B 轮由 DST Global 领投、估值 5.4 亿美元。CEO Alex Mashrabov 近期在 X 称公司年化收入已达 15 亿美元，客户包括英伟达与 Ramp。公司 2023 年成立、总部位于旧金山，产品被在线创作者、品牌广告商及竖屏短剧制作采用。",
+            "若坐实，将是 AI 视频生成赛道估值与营收的双料跃升，但\"未官宣＋单一信源\"使其仍属高不确定性的融资传闻。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": true,
+          "url": "https://www.techflowpost.com/en-US/newsletter/148701/higgsfield-nears-15-billion-valuation",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 20,
+          "title": "AI 动画科技公司 Fly Media 获 1000 万美元种子轮融资",
+          "summary": "据 IT 桔子 12 月 7 日消息，AI 动画科技研发商 Fly Media 获得 1000 万美元种子轮融资，由 LiveMode 领投，FJ Labs、Daphni、Big Bets、Norte Ventures、MAYA Capit",
+          "paragraphs": [
+            "据 IT 桔子 12 月 7 日消息，AI 动画科技研发商 Fly Media 获得 1000 万美元种子轮融资，由 LiveMode 领投，FJ Labs、Daphni、Big Bets、Norte Ventures、MAYA Capital、ONEVC、Alter VC、Valutia、Paros Ventures 及 Alex Zubillaga 参投。公司自研 Fly Studio 制片平台，统一编排 Sora、Veo、Kling、Seedance、ElevenLabs 等主流模型，实现脚本到成片全链路自动化；采用\"短视频小测—数据反馈—长系列加码\"闭环孵化自有动画角色 IP，通过广告分成、品牌合作、IP 授权与自营商品变现。",
+            "以\"模型编排平台＋自有 IP 闭环\"切入 AI 动画，是 AIGC 内容公司从工具走向可运营 IP 的典型融资样本。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.qq.com/rain/a/20261207A08CWX00",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 21,
+          "title": "Drake 的 Fortnite 虚拟演唱会以 1,900 万同时在线创纪录",
+          "summary": "Epic 称 Fortnite \"Out of Time\" 活动结尾的 Drake 数字演唱会吸引超过 1,900 万同时在线用户，超过此前 2024 年 Remix: The Finale 的 1,430 万，成为 Fortnite 史上",
+          "paragraphs": [
+            "Epic 称 Fortnite \"Out of Time\" 活动结尾的 Drake 数字演唱会吸引超过 1,900 万同时在线用户，超过此前 2024 年 Remix: The Finale 的 1,430 万，成为 Fortnite 史上最大活动，也是\"任何数字演唱会\"的全球纪录。演出使用 Epic 的 MetaHuman 技术，Drake 的面部与动作由真人捕捉驱动，并包含为 Fortnite 现场录制的定制人声；超过 Travis Scott、Ariana Grande、Eminem 此前的 Fortnite 演出，也超过 Bruno Mars 在 Roblox 的 1,280 万。活动同时预览了 Fortnite Infinite 的 Barrier Bay 地图与\"获胜即携带装备进入下一局\"规则。",
+            "MetaHuman 驱动的实时虚拟演出已能稳定承载近 2,000 万人，说明数字人演出的制作管线与后端承载都进入了可商业化复制的阶段。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 22,
+          "title": "四年内 200 多家游戏工作室关闭，89% 在北美与欧洲",
+          "summary": "Amir Satvat 基于其创办的 ASGC 社区数据统计：2022—2026 年共有 200 多家游戏工作室关闭，而 2017—2021 年仅 58 家；其中 33% 在美国、12% 在加拿大，亚洲 20 家（约 10%）。关闭工作室平",
+          "paragraphs": [
+            "Amir Satvat 基于其创办的 ASGC 社区数据统计：2022—2026 年共有 200 多家游戏工作室关闭，而 2017—2021 年仅 58 家；其中 33% 在美国、12% 在加拿大，亚洲 20 家（约 10%）。关闭工作室平均成立 11 年、平均 58 人；一半运营不足 9 年，一半超过 9 年。Satvat 估算这相当于损失超过 2,200 年的游戏开发公司历史，并指出新工作室数量无法抵消\"第三作才出彩\"的成熟团队流失。",
+            "这是目前覆盖年限最长的一份工作室关闭统计，反驳了\"新公司补上就行\"的乐观说法，也是判断行业整合是否见底的基准数据。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 23,
+          "title": "Rockstar 把 GTA 6 开发档案捐给法国国家图书馆",
+          "summary": "Rockstar 向法国国家图书馆（BnF）捐赠一批 GTA 6 开发资料，包含文档、草图、音乐与中间版本，按多个主题组织，强调\"文本与图像\"并重；由法国电子组合 Justice 制作的游戏原声也在捐赠之列。上周四在巴黎弗朗索瓦·密特朗图书",
+          "paragraphs": [
+            "Rockstar 向法国国家图书馆（BnF）捐赠一批 GTA 6 开发资料，包含文档、草图、音乐与中间版本，按多个主题组织，强调\"文本与图像\"并重；由法国电子组合 Justice 制作的游戏原声也在捐赠之列。上周四在巴黎弗朗索瓦·密特朗图书馆举行交接仪式，研究者可在 2027 年初查阅，用于研究这款游戏长达八年的开发过程与创作决策。BnF 称这是首次有 Rockstar 级别的、以保密著称的工作室向遗产机构交出设计痕迹与工作版本。",
+            "AAA 游戏的\"过程资产\"首次进入国家级档案体系，为游戏开发史与数字保存提供了可引用的公共材料。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 24,
+          "title": "《Spider-Man: Beyond the Spider-Verse》首支预告发布",
+          "summary": "《Spider-Man: Beyond the Spider-Verse》发布首支预告，确认 2027 年 6 月 18 日上映，并称其为首部为 IMAX 拍摄的动画电影。故事接续 Miles Morales 被困平行宇宙、遇到成为 Pro",
+          "paragraphs": [
+            "《Spider-Man: Beyond the Spider-Verse》发布首支预告，确认 2027 年 6 月 18 日上映，并称其为首部为 IMAX 拍摄的动画电影。故事接续 Miles Morales 被困平行宇宙、遇到成为 Prowler 的另一个自己。导演 Bob Persichetti 与 Justin K. Thompson，Phil Lord、Christopher Miller 等继续编剧/制片；该宇宙中 Miles 的父亲已死、叔叔 Aaron 仍活着，他必须在自家宇宙父亲性命受威胁前找到回去的方法。作为三部曲终章，距上一部《Across the Spider-Verse》已近四年。",
+            "\"首部 IMAX 动画\"意味着分镜、画幅与渲染管线要为超大银幕重做，是三渲二动画工业化的一次压力测试。",
+            "---"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://80.lv/articles/spider-man-beyond-the-spider-verse-receives-its-first-trailer/",
+          "time": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "name": "名人动态",
+      "items": [
+        {
+          "id": 25,
+          "title": "特斯拉与 SpaceX 终止合并谈判，特斯拉股价跌超 12%",
+          "summary": "特斯拉与 SpaceX 于 12 月 7 日分别发布公告，宣布终止合并业务谈判并解散各自成立的特别委员会，原因是估值定价等核心条款未能达成一致。受此影响，特斯拉 12 月 7 日早盘一度大跌超 12%，SpaceX 跌超 2%。马斯克在特斯",
+          "paragraphs": [
+            "特斯拉与 SpaceX 于 12 月 7 日分别发布公告，宣布终止合并业务谈判并解散各自成立的特别委员会，原因是估值定价等核心条款未能达成一致。受此影响，特斯拉 12 月 7 日早盘一度大跌超 12%，SpaceX 跌超 2%。马斯克在特斯拉与 SpaceX 均任 CEO，10 月 20 日确认两家公司独立董事已分别成立特别委员会，过去数周就合并可行性展开谈判；此前市场曾传出这笔潜在交易规模达 3.5 万亿美元。SpaceX 称将继续聚焦执行自身战略与使命。",
+            "本条为 12 月 4 日简报\"特斯拉 SpaceX 合并预期升温、力争年底前达成全股票方案\"的重大反转：从\"万亿美元合并箭在弦上\"到 abrupt 终止仅数日，凸显马斯克商业帝国资本运作的高波动性，也是当日科技股承压的主因之一。"
+          ],
+          "sources": [
+            "豆包",
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 26,
+          "title": "马斯克与奥特曼同日表态\"人类已身处奇点\"",
+          "summary": "12 月 7 日，特斯拉 CEO 埃隆·马斯克在播客对谈中直言\"我们已经处于奇点之中\"，OpenAI CEO 山姆·奥特曼则在 a16z 播客中称人类正处在\"奇点前夜\"。马斯克把超级智能形容为\"超音速海啸\"，称今年约经历六次冲击；预计 5–",
+          "paragraphs": [
+            "12 月 7 日，特斯拉 CEO 埃隆·马斯克在播客对谈中直言\"我们已经处于奇点之中\"，OpenAI CEO 山姆·奥特曼则在 a16z 播客中称人类正处在\"奇点前夜\"。马斯克把超级智能形容为\"超音速海啸\"，称今年约经历六次冲击；预计 5–10 年内（甚至可能 3–4 年）出现\"普遍史诗收入\"（Universal Epic Income），10–15 年全球或出现数十亿台机器人。奥特曼称已无法对 2029 年做有把握的预测（\"你看不到三年之外\"），并把\"一万个智能体去中心化协同\"定义为新的扩展定律向量；他透露 OpenAI 正与其他实验室讨论为 AI 相对人类的智能设定共同上限，并预计数学模型将在现有加密体系中发现严重漏洞。两人均认为传统估值与资本配置框架面临重估；a16z 联合创始人 Ben Horowitz 称\"对把资本锁定十年感到非常不安\"。",
+            "两位最具影响力的 AI 人物在同一天用近乎一致的时间尺度描述奇点，对市场预期与 AI 治理叙事均有风向标意义。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.qq.com/rain/a/20261207A0D66V00",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 27,
+          "title": "特朗普催美联储\"大幅降息\"，并称超级智能\"不能太超级\"",
+          "summary": "美联储议息会议前夕，特朗普 12 月 7 日（周日）在社交媒体发文，称美国利率过高、美联储\"难辞其咎\"，要求\"大幅降息而非小幅降息\"；同日他还表示\"必须小心，不能让超级智能'太'超级\"。特朗普称\"根本没有真正的通货膨胀，只有通货紧缩\"，指高",
+          "paragraphs": [
+            "美联储议息会议前夕，特朗普 12 月 7 日（周日）在社交媒体发文，称美国利率过高、美联储\"难辞其咎\"，要求\"大幅降息而非小幅降息\"；同日他还表示\"必须小心，不能让超级智能'太'超级\"。特朗普称\"根本没有真正的通货膨胀，只有通货紧缩\"，指高利率已令房地产市场\"死亡\"。市场普遍预计本周 FOMC 加息 25 个基点；11 月非农意外减少 6000 人、远低于增加的 9 万人预期，为利率路径增添变数。其在超级智能问题上的表态与\"美国超级智能工作组\"要求企业限期落实安全监督机制同日出现。",
+            "作为政要，特朗普同时就货币政策与 AI 安全划线，反映 AI 议题已进入最高决策层的公开话语体系。"
+          ],
+          "sources": [
+            "WorkBuddy"
+          ],
+          "unverified": false,
+          "url": "https://news.qq.com/rain/a/20261207A04EDI00",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 28,
+          "title": "贝索斯领投蓝色起源超 100 亿美元 A 轮融资，估值超 1400 亿美元",
+          "summary": "12 月 7 日，蓝色起源（Blue Origin）宣布完成超过 100 亿美元的 A 轮融资，投后估值超过 1400 亿美元，由 Coatue 与公司创始人杰夫·贝索斯领投，因认购踊跃而超额完成。这是蓝色起源自 2000 年成立以来首次引",
+          "paragraphs": [
+            "12 月 7 日，蓝色起源（Blue Origin）宣布完成超过 100 亿美元的 A 轮融资，投后估值超过 1400 亿美元，由 Coatue 与公司创始人杰夫·贝索斯领投，因认购踊跃而超额完成。这是蓝色起源自 2000 年成立以来首次引入外部投资者，投资方包括亚马逊、英伟达和 OpenAI，以及 Accel、富达、富兰克林邓普顿、高盛资产管理、摩根大通战略投资集团、Khosla Ventures 等；据报道贝索斯个人出资约 20 亿美元。",
+            "英伟达与 OpenAI 同时参投贝索斯的航天公司，显示 AI 资本正向太空与算力的基础设施层外溢；同一天马斯克的特斯拉–SpaceX 合并告吹，贝索斯的航天公司则拿到史上最大规模首轮外部融资，两人的太空竞赛叙事同日反转。"
+          ],
+          "sources": [
+            "WorkBuddy",
+            "莉莉"
+          ],
+          "unverified": false,
+          "url": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
+          "time": "2026-12-08"
+        },
+        {
+          "id": 29,
+          "title": "比特币下跌触发 Trump Media 保证金追缴",
+          "summary": "比特币连续一周下跌，部分原因被归为\"AI 主导的密码学突破\"引发的区块链安全焦虑。TechCrunch 报道，Trump Media and Technology Group 今年以比特币储备为抵押，从 Coinbase 与 Blockch",
+          "paragraphs": [
+            "比特币连续一周下跌，部分原因被归为\"AI 主导的密码学突破\"引发的区块链安全焦虑。TechCrunch 报道，Trump Media and Technology Group 今年以比特币储备为抵押，从 Coinbase 与 Blockchain.com 借入 4.5 亿美元，价格跌至阈值后已触发保证金追缴。详细账目来自开发者兼记者 Molly White 依据链上记录所做的核对；TMTG 的比特币 treasury 项目建立在此前加密行情高点；Coinbase 与 Blockchain.com 均未对媒体置评。",
+            "AI 加密议题第一次以\"上市公司保证金追缴\"的形式传导到传统资本市场，也把特朗普家族商业与加密敞口重新推到台面。"
+          ],
+          "sources": [
+            "豆包"
+          ],
+          "unverified": false,
+          "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+          "time": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}
